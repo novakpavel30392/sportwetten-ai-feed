@@ -1,50 +1,16 @@
 {
   "schema_version": 1,
   "forecast_window": {
-    "start": "2026-12-21",
-    "end": "2026-12-24",
+    "start": "2026-12-22",
+    "end": "2026-12-25",
     "days": 4,
     "timezone": "Europe/Zurich"
   },
-  "generated_at": "2026-12-21T21:08:06.411472+00:00",
+  "generated_at": "2026-12-22T02:44:42.710582+00:00",
   "mode": "training",
   "target_daily_tips": 10,
   "daily_target_reached": false,
   "daily_tip_status": {
-    "2026-12-21": {
-      "eligible": 0,
-      "selected": 0,
-      "target_reached": false,
-      "target": 10,
-      "shortfall": 10,
-      "matches": 0,
-      "full_coverage_matches": 0,
-      "candidate_markets": 0,
-      "recommended_candidates": 0,
-      "selector_rejected": 0,
-      "rejected_markets": {},
-      "reason_codes": [
-        "no_upcoming_fixtures",
-        "insufficient_qualified_candidates",
-        "source_data_incomplete",
-        "provider_status_not_upcoming"
-      ],
-      "provider_observations": 5,
-      "excluded_kickoff_conflicts": 0,
-      "excluded_provider_status": 5,
-      "excluded_started_matches": 0,
-      "source_errors": [
-        "TheSportsDB 2026-12-21: TheSportsDB failed for all 12 requested leagues",
-        "TheSportsDB 2026-12-22: TheSportsDB failed for all 12 requested leagues"
-      ],
-      "partial_source_failures": [
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-20",
-          "league": "4344"
-        }
-      ]
-    },
     "2026-12-22": {
       "eligible": 5,
       "selected": 5,
@@ -71,11 +37,21 @@
       "excluded_provider_status": 0,
       "excluded_started_matches": 0,
       "source_errors": [
-        "TheSportsDB 2026-12-21: TheSportsDB failed for all 12 requested leagues",
         "TheSportsDB 2026-12-22: TheSportsDB failed for all 12 requested leagues",
         "TheSportsDB 2026-12-23: TheSportsDB failed for all 12 requested leagues"
       ],
-      "partial_source_failures": []
+      "partial_source_failures": [
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-21",
+          "league": "4337"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-21",
+          "league": "4344"
+        }
+      ]
     },
     "2026-12-23": {
       "eligible": 0,
@@ -134,11 +110,153 @@
         {
           "source": "TheSportsDB",
           "query_date": "2026-12-25",
-          "league": "4337"
+          "league": "4328"
         },
         {
           "source": "TheSportsDB",
           "query_date": "2026-12-25",
+          "league": "4329"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4331"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4399"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4335"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4400"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4332"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4394"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4334"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4401"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4337"
+        }
+      ]
+    },
+    "2026-12-25": {
+      "eligible": 0,
+      "selected": 0,
+      "target_reached": false,
+      "target": 10,
+      "shortfall": 10,
+      "matches": 0,
+      "full_coverage_matches": 0,
+      "candidate_markets": 0,
+      "recommended_candidates": 0,
+      "selector_rejected": 0,
+      "rejected_markets": {},
+      "reason_codes": [
+        "no_upcoming_fixtures",
+        "insufficient_qualified_candidates",
+        "source_data_incomplete"
+      ],
+      "provider_observations": 0,
+      "excluded_kickoff_conflicts": 0,
+      "excluded_provider_status": 0,
+      "excluded_started_matches": 0,
+      "source_errors": [
+        "TheSportsDB 2026-12-24: TheSportsDB failed for all 12 requested leagues"
+      ],
+      "partial_source_failures": [
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4328"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4329"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4331"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4399"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4335"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4400"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4332"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4394"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4334"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4401"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4337"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-26",
+          "league": "4401"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-26",
+          "league": "4337"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-26",
           "league": "4344"
         }
       ]
@@ -190,7 +308,7 @@
       "source_ids": {
         "espn": "401885363"
       },
-      "retrieved_at": "2026-12-21T21:06:03.214443+00:00",
+      "retrieved_at": "2026-12-22T02:42:29.561809+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -214,11 +332,11 @@
           "label": "1 · Braga gewinnt",
           "probability": 0.5435,
           "fair_odds": 1.84,
-          "bookmaker_odds": 1.42,
+          "bookmaker_odds": 1.39,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-21T21:06:03.214443+00:00",
-          "value_edge": -0.23,
+          "odds_retrieved_at": "2026-12-22T02:42:29.561809+00:00",
+          "value_edge": -0.2434,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -231,13 +349,13 @@
           "id": "draw",
           "group": "1x2",
           "label": "X · Unentschieden",
-          "probability": 0.2322,
+          "probability": 0.2323,
           "fair_odds": 4.31,
-          "bookmaker_odds": 4.7,
+          "bookmaker_odds": 4.8,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-21T21:06:03.214443+00:00",
-          "value_edge": 0.0915,
+          "odds_retrieved_at": "2026-12-22T02:42:29.561809+00:00",
+          "value_edge": 0.1149,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -250,13 +368,13 @@
           "id": "away_win",
           "group": "1x2",
           "label": "2 · Académico de Viseu gewinnt",
-          "probability": 0.2242,
+          "probability": 0.2243,
           "fair_odds": 4.46,
-          "bookmaker_odds": 7.0,
+          "bookmaker_odds": 7.5,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-21T21:06:03.214443+00:00",
-          "value_edge": 0.5697,
+          "odds_retrieved_at": "2026-12-22T02:42:29.561809+00:00",
+          "value_edge": 0.6819,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "locked_validation",
@@ -269,13 +387,13 @@
           "id": "over_2_5",
           "group": "over_under",
           "label": "Over 2,5 Tore",
-          "probability": 0.6232,
-          "fair_odds": 1.6,
+          "probability": 0.623,
+          "fair_odds": 1.61,
           "bookmaker_odds": 1.69,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-21T21:06:03.214443+00:00",
-          "value_edge": 0.0529,
+          "odds_retrieved_at": "2026-12-22T02:42:29.561809+00:00",
+          "value_edge": 0.0527,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -288,13 +406,13 @@
           "id": "under_2_5",
           "group": "over_under",
           "label": "Under 2,5 Tore",
-          "probability": 0.3768,
+          "probability": 0.377,
           "fair_odds": 2.65,
           "bookmaker_odds": 2.1,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-21T21:06:03.214443+00:00",
-          "value_edge": -0.2086,
+          "odds_retrieved_at": "2026-12-22T02:42:29.561809+00:00",
+          "value_edge": -0.2084,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -307,7 +425,7 @@
           "id": "btts_yes",
           "group": "btts",
           "label": "Beide Teams treffen · Ja",
-          "probability": 0.6175,
+          "probability": 0.6174,
           "fair_odds": 1.62,
           "bookmaker_odds": null,
           "bookmaker": null,
@@ -326,7 +444,7 @@
           "id": "btts_no",
           "group": "btts",
           "label": "Beide Teams treffen · Nein",
-          "probability": 0.3825,
+          "probability": 0.3826,
           "fair_odds": 2.61,
           "bookmaker_odds": null,
           "bookmaker": null,
@@ -345,7 +463,7 @@
           "id": "btts_over_2_5",
           "group": "btts",
           "label": "BTTS + Over 2,5",
-          "probability": 0.5117,
+          "probability": 0.5116,
           "fair_odds": 1.95,
           "bookmaker_odds": null,
           "bookmaker": null,
@@ -383,7 +501,7 @@
           "id": "home_scores_both_halves",
           "group": "halves",
           "label": "Braga trifft in beiden HZ",
-          "probability": 0.3859,
+          "probability": 0.3858,
           "fair_odds": 2.59,
           "bookmaker_odds": null,
           "bookmaker": null,
@@ -403,7 +521,7 @@
           "group": "halves",
           "label": "Académico de Viseu trifft in beiden HZ",
           "probability": 0.2077,
-          "fair_odds": 4.81,
+          "fair_odds": 4.82,
           "bookmaker_odds": null,
           "bookmaker": null,
           "odds_source": null,
@@ -436,7 +554,7 @@
       "source_ids": {
         "espn": "401885358"
       },
-      "retrieved_at": "2026-12-21T21:06:03.214443+00:00",
+      "retrieved_at": "2026-12-22T02:42:29.561809+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -559,13 +677,13 @@
           "id": "home_win",
           "group": "1x2",
           "label": "1 · Sporting CP gewinnt",
-          "probability": 0.7906,
-          "fair_odds": 1.26,
+          "probability": 0.7905,
+          "fair_odds": 1.27,
           "bookmaker_odds": 1.18,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-21T21:06:03.214443+00:00",
-          "value_edge": -0.0656,
+          "odds_retrieved_at": "2026-12-22T02:42:29.561809+00:00",
+          "value_edge": -0.0658,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -579,12 +697,12 @@
           "group": "1x2",
           "label": "X · Unentschieden",
           "probability": 0.1322,
-          "fair_odds": 7.57,
+          "fair_odds": 7.56,
           "bookmaker_odds": 8.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-21T21:06:03.214443+00:00",
-          "value_edge": 0.0573,
+          "odds_retrieved_at": "2026-12-22T02:42:29.561809+00:00",
+          "value_edge": 0.0578,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -597,13 +715,13 @@
           "id": "away_win",
           "group": "1x2",
           "label": "2 · Estoril gewinnt",
-          "probability": 0.0772,
-          "fair_odds": 12.95,
+          "probability": 0.0773,
+          "fair_odds": 12.94,
           "bookmaker_odds": 12.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-21T21:06:03.214443+00:00",
-          "value_edge": -0.0734,
+          "odds_retrieved_at": "2026-12-22T02:42:29.561809+00:00",
+          "value_edge": -0.0727,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "locked_validation",
@@ -616,7 +734,7 @@
           "id": "over_2_5",
           "group": "over_under",
           "label": "Over 2,5 Tore",
-          "probability": 0.7562,
+          "probability": 0.7561,
           "fair_odds": 1.32,
           "bookmaker_odds": null,
           "bookmaker": null,
@@ -635,7 +753,7 @@
           "id": "under_2_5",
           "group": "over_under",
           "label": "Under 2,5 Tore",
-          "probability": 0.2438,
+          "probability": 0.2439,
           "fair_odds": 4.1,
           "bookmaker_odds": null,
           "bookmaker": null,
@@ -711,7 +829,7 @@
           "id": "first_half_over_1_5",
           "group": "halves",
           "label": "1. HZ Over 1,5",
-          "probability": 0.55,
+          "probability": 0.5499,
           "fair_odds": 1.82,
           "bookmaker_odds": null,
           "bookmaker": null,
@@ -730,7 +848,7 @@
           "id": "home_scores_both_halves",
           "group": "halves",
           "label": "Sporting CP trifft in beiden HZ",
-          "probability": 0.612,
+          "probability": 0.6118,
           "fair_odds": 1.63,
           "bookmaker_odds": null,
           "bookmaker": null,
@@ -750,7 +868,7 @@
           "group": "halves",
           "label": "Estoril trifft in beiden HZ",
           "probability": 0.1204,
-          "fair_odds": 8.31,
+          "fair_odds": 8.3,
           "bookmaker_odds": null,
           "bookmaker": null,
           "odds_source": null,
@@ -768,28 +886,18 @@
     }
   ],
   "ai_150_plus": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "target_odds": 150.0,
     "status": "no_qualified_combo",
     "quote_type": "fair_model_odds",
     "risk_profile": "aggressive",
     "correlation_control": "one_market_per_match_and_max_three_per_league",
-    "eligible_candidates": 0,
+    "eligible_candidates": 12,
     "legs": [],
     "real_money_status": "locked_model_validation",
     "separate_from_daily_tips": true,
     "max_tips_per_match": 1,
     "daily_combinations": {
-      "2026-12-21": {
-        "date": "2026-12-21",
-        "target_odds": 150.0,
-        "status": "no_qualified_combo",
-        "quote_type": "fair_model_odds",
-        "risk_profile": "aggressive",
-        "correlation_control": "one_market_per_match_and_max_three_per_league",
-        "eligible_candidates": 0,
-        "legs": []
-      },
       "2026-12-22": {
         "date": "2026-12-22",
         "target_odds": 150.0,
@@ -819,23 +927,88 @@
         "correlation_control": "one_market_per_match_and_max_three_per_league",
         "eligible_candidates": 0,
         "legs": []
+      },
+      "2026-12-25": {
+        "date": "2026-12-25",
+        "target_odds": 150.0,
+        "status": "no_qualified_combo",
+        "quote_type": "fair_model_odds",
+        "risk_profile": "aggressive",
+        "correlation_control": "one_market_per_match_and_max_three_per_league",
+        "eligible_candidates": 0,
+        "legs": []
       }
     }
   },
   "source_status": {
     "query_dates": [
-      "2026-12-20",
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
       "2026-12-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "partial_failures": [
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-20",
+        "query_date": "2026-12-21",
+        "league": "4337"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-21",
         "league": "4344"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4328"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4329"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4331"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4399"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4335"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4400"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4332"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4394"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4334"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4401"
       },
       {
         "source": "TheSportsDB",
@@ -844,7 +1017,17 @@
       },
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-25",
+        "query_date": "2026-12-26",
+        "league": "4401"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-26",
+        "league": "4337"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-26",
         "league": "4344"
       }
     ],
@@ -854,19 +1037,28 @@
     "api_football_fixtures": 0,
     "api_football_odds": 0,
     "api_football_state": "not_configured",
-    "espn_fixtures": 2,
-    "espn_odds": 8,
+    "espn_fixtures": 22,
+    "espn_odds": 104,
     "openligadb_fixtures": 0,
-    "openfootball_fixtures": 5,
-    "thesportsdb_fixtures": 0,
+    "openfootball_fixtures": 19,
+    "thesportsdb_fixtures": 7,
     "thesportsdb_confirmed_fixtures": 0,
     "thesportsdb_failed_leagues": [
+      "4328",
+      "4329",
+      "4331",
+      "4332",
+      "4334",
+      "4335",
       "4337",
-      "4344"
+      "4344",
+      "4394",
+      "4399",
+      "4400",
+      "4401"
     ],
     "merged_fixtures": 2,
     "errors": [
-      "TheSportsDB 2026-12-21: TheSportsDB failed for all 12 requested leagues",
       "TheSportsDB 2026-12-22: TheSportsDB failed for all 12 requested leagues",
       "TheSportsDB 2026-12-23: TheSportsDB failed for all 12 requested leagues",
       "TheSportsDB 2026-12-24: TheSportsDB failed for all 12 requested leagues"
@@ -874,7 +1066,7 @@
   },
   "training": {
     "matches": 31883,
-    "cutoff_exclusive": "2026-12-21",
+    "cutoff_exclusive": "2026-12-22",
     "future_leakage_guard": true,
     "market_registry": "reports/market_registry_calibrated.json",
     "real_money_approved_markets": 0,
@@ -897,10 +1089,10 @@
   },
   "live_evaluation": {
     "schema_version": 1,
-    "generated_at": "2026-12-21T21:05:58.953305+00:00",
+    "generated_at": "2026-12-22T02:42:35.152165+00:00",
     "total_predictions": 19952,
-    "settled_predictions": 19628,
-    "pending_predictions": 324,
+    "settled_predictions": 19660,
+    "pending_predictions": 292,
     "excluded_predictions": 6404,
     "identity_audit": [
       {
@@ -2120,8 +2312,8 @@
     "excluded_missing_half_time": 5505,
     "excluded_missing_final_result": 704,
     "all": {
-      "predictions": 19628,
-      "fixture_ids": 2290,
+      "predictions": 19660,
+      "fixture_ids": 2294,
       "calibration_bins": [
         {
           "lower": 0.0,
@@ -2142,42 +2334,42 @@
         {
           "lower": 0.2,
           "upper": 0.3,
-          "predictions": 3910,
-          "mean_probability": 0.260274,
-          "observed_frequency": 0.264706,
-          "gap": 0.004432
+          "predictions": 3918,
+          "mean_probability": 0.260276,
+          "observed_frequency": 0.264931,
+          "gap": 0.004655
         },
         {
           "lower": 0.3,
           "upper": 0.4,
-          "predictions": 3675,
-          "mean_probability": 0.351644,
-          "observed_frequency": 0.381224,
-          "gap": 0.029581
+          "predictions": 3677,
+          "mean_probability": 0.351637,
+          "observed_frequency": 0.381289,
+          "gap": 0.029653
         },
         {
           "lower": 0.4,
           "upper": 0.5,
-          "predictions": 5667,
-          "mean_probability": 0.4502,
-          "observed_frequency": 0.463737,
-          "gap": 0.013538
+          "predictions": 5680,
+          "mean_probability": 0.450191,
+          "observed_frequency": 0.464085,
+          "gap": 0.013894
         },
         {
           "lower": 0.5,
           "upper": 0.6,
-          "predictions": 4233,
-          "mean_probability": 0.544259,
-          "observed_frequency": 0.533192,
-          "gap": -0.011068
+          "predictions": 4241,
+          "mean_probability": 0.544273,
+          "observed_frequency": 0.532893,
+          "gap": -0.01138
         },
         {
           "lower": 0.6,
           "upper": 0.7,
-          "predictions": 1259,
-          "mean_probability": 0.63725,
-          "observed_frequency": 0.607625,
-          "gap": -0.029625
+          "predictions": 1260,
+          "mean_probability": 0.637244,
+          "observed_frequency": 0.607143,
+          "gap": -0.030101
         },
         {
           "lower": 0.7,
@@ -2196,14 +2388,14 @@
           "gap": -0.061715
         }
       ],
-      "brier": 0.230514,
-      "accuracy": 0.607,
-      "roi": -0.0877,
-      "roi_bets": 7368
+      "brier": 0.230575,
+      "accuracy": 0.6068,
+      "roi": -0.0879,
+      "roi_bets": 7381
     },
     "daily_tips": {
-      "predictions": 1035,
-      "fixture_ids": 838,
+      "predictions": 1041,
+      "fixture_ids": 842,
       "calibration_bins": [
         {
           "lower": 0.1,
@@ -2232,26 +2424,26 @@
         {
           "lower": 0.4,
           "upper": 0.5,
-          "predictions": 39,
-          "mean_probability": 0.463559,
-          "observed_frequency": 0.538462,
-          "gap": 0.074903
+          "predictions": 40,
+          "mean_probability": 0.463045,
+          "observed_frequency": 0.55,
+          "gap": 0.086955
         },
         {
           "lower": 0.5,
           "upper": 0.6,
-          "predictions": 529,
-          "mean_probability": 0.553224,
-          "observed_frequency": 0.517958,
-          "gap": -0.035266
+          "predictions": 533,
+          "mean_probability": 0.55318,
+          "observed_frequency": 0.514071,
+          "gap": -0.039109
         },
         {
           "lower": 0.6,
           "upper": 0.7,
-          "predictions": 294,
-          "mean_probability": 0.643387,
-          "observed_frequency": 0.632653,
-          "gap": -0.010734
+          "predictions": 295,
+          "mean_probability": 0.643339,
+          "observed_frequency": 0.630508,
+          "gap": -0.01283
         },
         {
           "lower": 0.7,
@@ -2270,14 +2462,14 @@
           "gap": -0.166083
         }
       ],
-      "brier": 0.234105,
-      "accuracy": 0.5913,
-      "roi": -0.032,
-      "roi_bets": 487
+      "brier": 0.234588,
+      "accuracy": 0.5879,
+      "roi": -0.036,
+      "roi_bets": 489
     },
     "ai_150_plus": {
-      "predictions": 780,
-      "fixture_ids": 670,
+      "predictions": 782,
+      "fixture_ids": 672,
       "calibration_bins": [
         {
           "lower": 0.1,
@@ -2306,18 +2498,18 @@
         {
           "lower": 0.4,
           "upper": 0.5,
-          "predictions": 113,
-          "mean_probability": 0.4562,
-          "observed_frequency": 0.424779,
-          "gap": -0.031421
+          "predictions": 114,
+          "mean_probability": 0.45637,
+          "observed_frequency": 0.421053,
+          "gap": -0.035318
         },
         {
           "lower": 0.5,
           "upper": 0.6,
-          "predictions": 256,
-          "mean_probability": 0.558451,
-          "observed_frequency": 0.566406,
-          "gap": 0.007955
+          "predictions": 257,
+          "mean_probability": 0.558391,
+          "observed_frequency": 0.564202,
+          "gap": 0.005812
         },
         {
           "lower": 0.6,
@@ -2344,10 +2536,10 @@
           "gap": -0.325175
         }
       ],
-      "brier": 0.230241,
-      "accuracy": 0.6269,
-      "roi": -0.024,
-      "roi_bets": 449
+      "brier": 0.230319,
+      "accuracy": 0.6266,
+      "roi": -0.0261,
+      "roi_bets": 450
     },
     "markets": {
       "away_scores_both_halves": {
@@ -2401,8 +2593,8 @@
         "roi_bets": 0
       },
       "away_win": {
-        "predictions": 2290,
-        "fixture_ids": 2290,
+        "predictions": 2294,
+        "fixture_ids": 2294,
         "calibration_bins": [
           {
             "lower": 0.0,
@@ -2423,10 +2615,10 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "predictions": 966,
-            "mean_probability": 0.261475,
-            "observed_frequency": 0.275362,
-            "gap": 0.013888
+            "predictions": 969,
+            "mean_probability": 0.261466,
+            "observed_frequency": 0.276574,
+            "gap": 0.015108
           },
           {
             "lower": 0.3,
@@ -2439,10 +2631,10 @@
           {
             "lower": 0.4,
             "upper": 0.5,
-            "predictions": 232,
-            "mean_probability": 0.439383,
-            "observed_frequency": 0.461207,
-            "gap": 0.021824
+            "predictions": 233,
+            "mean_probability": 0.439448,
+            "observed_frequency": 0.463519,
+            "gap": 0.024071
           },
           {
             "lower": 0.5,
@@ -2477,14 +2669,14 @@
             "gap": 0.1269
           }
         ],
-        "brier": 0.203077,
-        "accuracy": 0.6978,
-        "roi": -0.1245,
-        "roi_bets": 1712
+        "brier": 0.203398,
+        "accuracy": 0.697,
+        "roi": -0.1233,
+        "roi_bets": 1715
       },
       "btts_no": {
-        "predictions": 2290,
-        "fixture_ids": 2290,
+        "predictions": 2294,
+        "fixture_ids": 2294,
         "calibration_bins": [
           {
             "lower": 0.2,
@@ -2505,18 +2697,18 @@
           {
             "lower": 0.4,
             "upper": 0.5,
-            "predictions": 1239,
-            "mean_probability": 0.448474,
-            "observed_frequency": 0.430993,
-            "gap": -0.017481
+            "predictions": 1242,
+            "mean_probability": 0.448444,
+            "observed_frequency": 0.430757,
+            "gap": -0.017687
           },
           {
             "lower": 0.5,
             "upper": 0.6,
-            "predictions": 533,
-            "mean_probability": 0.54088,
-            "observed_frequency": 0.470919,
-            "gap": -0.069961
+            "predictions": 534,
+            "mean_probability": 0.540926,
+            "observed_frequency": 0.470037,
+            "gap": -0.070888
           },
           {
             "lower": 0.6,
@@ -2535,14 +2727,14 @@
             "gap": 0.2842
           }
         ],
-        "brier": 0.245883,
-        "accuracy": 0.5563,
+        "brier": 0.245916,
+        "accuracy": 0.5562,
         "roi": null,
         "roi_bets": 0
       },
       "btts_over_2_5": {
-        "predictions": 2290,
-        "fixture_ids": 2290,
+        "predictions": 2294,
+        "fixture_ids": 2294,
         "calibration_bins": [
           {
             "lower": 0.1,
@@ -2555,10 +2747,10 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "predictions": 157,
-            "mean_probability": 0.271546,
-            "observed_frequency": 0.433121,
-            "gap": 0.161575
+            "predictions": 158,
+            "mean_probability": 0.271696,
+            "observed_frequency": 0.436709,
+            "gap": 0.165013
           },
           {
             "lower": 0.3,
@@ -2571,10 +2763,10 @@
           {
             "lower": 0.4,
             "upper": 0.5,
-            "predictions": 983,
-            "mean_probability": 0.442696,
-            "observed_frequency": 0.477111,
-            "gap": 0.034415
+            "predictions": 986,
+            "mean_probability": 0.442684,
+            "observed_frequency": 0.477688,
+            "gap": 0.035004
           },
           {
             "lower": 0.5,
@@ -2601,14 +2793,14 @@
             "gap": -0.7131
           }
         ],
-        "brier": 0.251048,
-        "accuracy": 0.541,
+        "brier": 0.251206,
+        "accuracy": 0.5405,
         "roi": null,
         "roi_bets": 0
       },
       "btts_yes": {
-        "predictions": 2290,
-        "fixture_ids": 2290,
+        "predictions": 2294,
+        "fixture_ids": 2294,
         "calibration_bins": [
           {
             "lower": 0.2,
@@ -2629,18 +2821,18 @@
           {
             "lower": 0.4,
             "upper": 0.5,
-            "predictions": 533,
-            "mean_probability": 0.45912,
-            "observed_frequency": 0.529081,
-            "gap": 0.069961
+            "predictions": 534,
+            "mean_probability": 0.459074,
+            "observed_frequency": 0.529963,
+            "gap": 0.070888
           },
           {
             "lower": 0.5,
             "upper": 0.6,
-            "predictions": 1238,
-            "mean_probability": 0.551487,
-            "observed_frequency": 0.568659,
-            "gap": 0.017172
+            "predictions": 1241,
+            "mean_probability": 0.551517,
+            "observed_frequency": 0.568896,
+            "gap": 0.017379
           },
           {
             "lower": 0.6,
@@ -2659,14 +2851,14 @@
             "gap": -0.099788
           }
         ],
-        "brier": 0.245883,
-        "accuracy": 0.5563,
+        "brier": 0.245916,
+        "accuracy": 0.5562,
         "roi": null,
         "roi_bets": 0
       },
       "draw": {
-        "predictions": 2290,
-        "fixture_ids": 2290,
+        "predictions": 2294,
+        "fixture_ids": 2294,
         "calibration_bins": [
           {
             "lower": 0.0,
@@ -2687,24 +2879,24 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "predictions": 1940,
-            "mean_probability": 0.261563,
-            "observed_frequency": 0.243814,
-            "gap": -0.017749
+            "predictions": 1943,
+            "mean_probability": 0.261562,
+            "observed_frequency": 0.243438,
+            "gap": -0.018124
           },
           {
             "lower": 0.3,
             "upper": 0.4,
-            "predictions": 230,
-            "mean_probability": 0.315685,
-            "observed_frequency": 0.256522,
-            "gap": -0.059163
+            "predictions": 231,
+            "mean_probability": 0.315639,
+            "observed_frequency": 0.255411,
+            "gap": -0.060228
           }
         ],
-        "brier": 0.183396,
-        "accuracy": 0.7585,
-        "roi": -0.0873,
-        "roi_bets": 1713
+        "brier": 0.183206,
+        "accuracy": 0.7589,
+        "roi": -0.0889,
+        "roi_bets": 1716
       },
       "first_half_over_1_5": {
         "predictions": 436,
@@ -2823,8 +3015,8 @@
         "roi_bets": 0
       },
       "home_win": {
-        "predictions": 2290,
-        "fixture_ids": 2290,
+        "predictions": 2294,
+        "fixture_ids": 2294,
         "calibration_bins": [
           {
             "lower": 0.0,
@@ -2845,10 +3037,10 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "predictions": 192,
-            "mean_probability": 0.25964,
-            "observed_frequency": 0.286458,
-            "gap": 0.026818
+            "predictions": 193,
+            "mean_probability": 0.25954,
+            "observed_frequency": 0.284974,
+            "gap": 0.025434
           },
           {
             "lower": 0.3,
@@ -2861,18 +3053,18 @@
           {
             "lower": 0.4,
             "upper": 0.5,
-            "predictions": 911,
-            "mean_probability": 0.444444,
-            "observed_frequency": 0.433589,
-            "gap": -0.010855
+            "predictions": 913,
+            "mean_probability": 0.444456,
+            "observed_frequency": 0.433735,
+            "gap": -0.010721
           },
           {
             "lower": 0.5,
             "upper": 0.6,
-            "predictions": 379,
-            "mean_probability": 0.544232,
-            "observed_frequency": 0.567282,
-            "gap": 0.02305
+            "predictions": 380,
+            "mean_probability": 0.544229,
+            "observed_frequency": 0.565789,
+            "gap": 0.02156
           },
           {
             "lower": 0.6,
@@ -2899,14 +3091,14 @@
             "gap": -0.08035
           }
         ],
-        "brier": 0.232868,
-        "accuracy": 0.6105,
-        "roi": -0.0653,
-        "roi_bets": 1711
+        "brier": 0.232859,
+        "accuracy": 0.6103,
+        "roi": -0.0658,
+        "roi_bets": 1714
       },
       "over_2_5": {
-        "predictions": 2290,
-        "fixture_ids": 2290,
+        "predictions": 2294,
+        "fixture_ids": 2294,
         "calibration_bins": [
           {
             "lower": 0.2,
@@ -2919,26 +3111,26 @@
           {
             "lower": 0.3,
             "upper": 0.4,
-            "predictions": 172,
-            "mean_probability": 0.365822,
-            "observed_frequency": 0.517442,
-            "gap": 0.15162
+            "predictions": 173,
+            "mean_probability": 0.365851,
+            "observed_frequency": 0.520231,
+            "gap": 0.15438
           },
           {
             "lower": 0.4,
             "upper": 0.5,
-            "predictions": 653,
-            "mean_probability": 0.45641,
-            "observed_frequency": 0.540582,
-            "gap": 0.084172
+            "predictions": 654,
+            "mean_probability": 0.456469,
+            "observed_frequency": 0.541284,
+            "gap": 0.084816
           },
           {
             "lower": 0.5,
             "upper": 0.6,
-            "predictions": 995,
-            "mean_probability": 0.539997,
-            "observed_frequency": 0.567839,
-            "gap": 0.027842
+            "predictions": 997,
+            "mean_probability": 0.540026,
+            "observed_frequency": 0.567703,
+            "gap": 0.027677
           },
           {
             "lower": 0.6,
@@ -2965,14 +3157,14 @@
             "gap": -0.075975
           }
         ],
-        "brier": 0.24765,
-        "accuracy": 0.5472,
-        "roi": -0.0594,
-        "roi_bets": 1116
+        "brier": 0.247725,
+        "accuracy": 0.5466,
+        "roi": -0.058,
+        "roi_bets": 1118
       },
       "under_2_5": {
-        "predictions": 2290,
-        "fixture_ids": 2290,
+        "predictions": 2294,
+        "fixture_ids": 2294,
         "calibration_bins": [
           {
             "lower": 0.1,
@@ -3001,26 +3193,26 @@
           {
             "lower": 0.4,
             "upper": 0.5,
-            "predictions": 993,
-            "mean_probability": 0.459922,
-            "observed_frequency": 0.433031,
-            "gap": -0.026891
+            "predictions": 995,
+            "mean_probability": 0.459893,
+            "observed_frequency": 0.433166,
+            "gap": -0.026727
           },
           {
             "lower": 0.5,
             "upper": 0.6,
-            "predictions": 654,
-            "mean_probability": 0.54337,
-            "observed_frequency": 0.458716,
-            "gap": -0.084655
+            "predictions": 655,
+            "mean_probability": 0.543312,
+            "observed_frequency": 0.458015,
+            "gap": -0.085297
           },
           {
             "lower": 0.6,
             "upper": 0.7,
-            "predictions": 173,
-            "mean_probability": 0.633981,
-            "observed_frequency": 0.479769,
-            "gap": -0.154212
+            "predictions": 174,
+            "mean_probability": 0.633953,
+            "observed_frequency": 0.477011,
+            "gap": -0.156941
           },
           {
             "lower": 0.7,
@@ -3031,10 +3223,10 @@
             "gap": -0.2321
           }
         ],
-        "brier": 0.24765,
-        "accuracy": 0.5463,
-        "roi": -0.0944,
-        "roi_bets": 1116
+        "brier": 0.247725,
+        "accuracy": 0.5458,
+        "roi": -0.096,
+        "roi_bets": 1118
       }
     },
     "leagues": {
@@ -3409,8 +3601,8 @@
         "roi_bets": 360
       },
       "La Liga": {
-        "predictions": 1181,
-        "fixture_ids": 142,
+        "predictions": 1189,
+        "fixture_ids": 143,
         "calibration_bins": [
           {
             "lower": 0.0,
@@ -3431,10 +3623,10 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "predictions": 207,
-            "mean_probability": 0.259144,
-            "observed_frequency": 0.26087,
-            "gap": 0.001725
+            "predictions": 209,
+            "mean_probability": 0.259421,
+            "observed_frequency": 0.258373,
+            "gap": -0.001048
           },
           {
             "lower": 0.3,
@@ -3447,18 +3639,18 @@
           {
             "lower": 0.4,
             "upper": 0.5,
-            "predictions": 334,
-            "mean_probability": 0.453611,
-            "observed_frequency": 0.48503,
-            "gap": 0.031419
+            "predictions": 338,
+            "mean_probability": 0.453514,
+            "observed_frequency": 0.488166,
+            "gap": 0.034651
           },
           {
             "lower": 0.5,
             "upper": 0.6,
-            "predictions": 270,
-            "mean_probability": 0.540534,
-            "observed_frequency": 0.540741,
-            "gap": 0.000207
+            "predictions": 272,
+            "mean_probability": 0.540435,
+            "observed_frequency": 0.540441,
+            "gap": 6e-06
           },
           {
             "lower": 0.6,
@@ -3477,14 +3669,14 @@
             "gap": 0.022025
           }
         ],
-        "brier": 0.218668,
-        "accuracy": 0.6367,
-        "roi": -0.1098,
-        "roi_bets": 568
+        "brier": 0.218678,
+        "accuracy": 0.6358,
+        "roi": -0.1112,
+        "roi_bets": 573
       },
       "La Liga 2": {
-        "predictions": 1384,
-        "fixture_ids": 173,
+        "predictions": 1392,
+        "fixture_ids": 174,
         "calibration_bins": [
           {
             "lower": 0.1,
@@ -3497,10 +3689,10 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "predictions": 262,
-            "mean_probability": 0.2612,
-            "observed_frequency": 0.278626,
-            "gap": 0.017426
+            "predictions": 264,
+            "mean_probability": 0.260952,
+            "observed_frequency": 0.280303,
+            "gap": 0.019351
           },
           {
             "lower": 0.3,
@@ -3513,18 +3705,18 @@
           {
             "lower": 0.4,
             "upper": 0.5,
-            "predictions": 369,
-            "mean_probability": 0.451938,
-            "observed_frequency": 0.495935,
-            "gap": 0.043997
+            "predictions": 372,
+            "mean_probability": 0.451872,
+            "observed_frequency": 0.494624,
+            "gap": 0.042751
           },
           {
             "lower": 0.5,
             "upper": 0.6,
-            "predictions": 297,
-            "mean_probability": 0.543754,
-            "observed_frequency": 0.491582,
-            "gap": -0.052172
+            "predictions": 300,
+            "mean_probability": 0.543828,
+            "observed_frequency": 0.493333,
+            "gap": -0.050494
           },
           {
             "lower": 0.6,
@@ -3543,8 +3735,8 @@
             "gap": -0.2348
           }
         ],
-        "brier": 0.238449,
-        "accuracy": 0.5658,
+        "brier": 0.238574,
+        "accuracy": 0.5661,
         "roi": -0.1084,
         "roi_bets": 696
       },
@@ -3681,8 +3873,8 @@
         "roi_bets": 378
       },
       "Premier League": {
-        "predictions": 1123,
-        "fixture_ids": 131,
+        "predictions": 1131,
+        "fixture_ids": 132,
         "calibration_bins": [
           {
             "lower": 0.0,
@@ -3703,10 +3895,10 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "predictions": 227,
-            "mean_probability": 0.25988,
-            "observed_frequency": 0.290749,
-            "gap": 0.030869
+            "predictions": 229,
+            "mean_probability": 0.2599,
+            "observed_frequency": 0.292576,
+            "gap": 0.032676
           },
           {
             "lower": 0.3,
@@ -3719,18 +3911,18 @@
           {
             "lower": 0.4,
             "upper": 0.5,
-            "predictions": 337,
-            "mean_probability": 0.451034,
-            "observed_frequency": 0.477745,
-            "gap": 0.026711
+            "predictions": 341,
+            "mean_probability": 0.451014,
+            "observed_frequency": 0.478006,
+            "gap": 0.026991
           },
           {
             "lower": 0.5,
             "upper": 0.6,
-            "predictions": 250,
-            "mean_probability": 0.545063,
-            "observed_frequency": 0.488,
-            "gap": -0.057063
+            "predictions": 252,
+            "mean_probability": 0.545265,
+            "observed_frequency": 0.484127,
+            "gap": -0.061138
           },
           {
             "lower": 0.6,
@@ -3749,14 +3941,14 @@
             "gap": 0.2381
           }
         ],
-        "brier": 0.23464,
-        "accuracy": 0.5904,
-        "roi": -0.0337,
-        "roi_bets": 555
+        "brier": 0.235056,
+        "accuracy": 0.5889,
+        "roi": -0.0328,
+        "roi_bets": 558
       },
       "Primeira Liga": {
-        "predictions": 868,
-        "fixture_ids": 104,
+        "predictions": 876,
+        "fixture_ids": 105,
         "calibration_bins": [
           {
             "lower": 0.0,
@@ -3777,42 +3969,42 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "predictions": 139,
-            "mean_probability": 0.262058,
-            "observed_frequency": 0.280576,
-            "gap": 0.018518
+            "predictions": 141,
+            "mean_probability": 0.262138,
+            "observed_frequency": 0.283688,
+            "gap": 0.02155
           },
           {
             "lower": 0.3,
             "upper": 0.4,
-            "predictions": 159,
-            "mean_probability": 0.350531,
-            "observed_frequency": 0.421384,
-            "gap": 0.070853
+            "predictions": 161,
+            "mean_probability": 0.350375,
+            "observed_frequency": 0.42236,
+            "gap": 0.071985
           },
           {
             "lower": 0.4,
             "upper": 0.5,
-            "predictions": 249,
-            "mean_probability": 0.454364,
-            "observed_frequency": 0.46988,
-            "gap": 0.015516
+            "predictions": 251,
+            "mean_probability": 0.454286,
+            "observed_frequency": 0.474104,
+            "gap": 0.019817
           },
           {
             "lower": 0.5,
             "upper": 0.6,
-            "predictions": 205,
-            "mean_probability": 0.539942,
-            "observed_frequency": 0.502439,
-            "gap": -0.037503
+            "predictions": 206,
+            "mean_probability": 0.540066,
+            "observed_frequency": 0.5,
+            "gap": -0.040066
           },
           {
             "lower": 0.6,
             "upper": 0.7,
-            "predictions": 37,
-            "mean_probability": 0.635865,
-            "observed_frequency": 0.513514,
-            "gap": -0.122351
+            "predictions": 38,
+            "mean_probability": 0.635687,
+            "observed_frequency": 0.5,
+            "gap": -0.135687
           },
           {
             "lower": 0.7,
@@ -3823,10 +4015,10 @@
             "gap": 0.070571
           }
         ],
-        "brier": 0.229903,
-        "accuracy": 0.5933,
-        "roi": -0.09,
-        "roi_bets": 427
+        "brier": 0.230516,
+        "accuracy": 0.5902,
+        "roi": -0.0931,
+        "roi_bets": 432
       },
       "Serie A": {
         "predictions": 1168,
@@ -6764,8 +6956,8 @@
           "roi_bets": 0
         },
         "away_win": {
-          "predictions": 142,
-          "fixture_ids": 142,
+          "predictions": 143,
+          "fixture_ids": 143,
           "calibration_bins": [
             {
               "lower": 0.0,
@@ -6786,10 +6978,10 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "predictions": 58,
-              "mean_probability": 0.253374,
-              "observed_frequency": 0.327586,
-              "gap": 0.074212
+              "predictions": 59,
+              "mean_probability": 0.254137,
+              "observed_frequency": 0.322034,
+              "gap": 0.067897
             },
             {
               "lower": 0.3,
@@ -6824,14 +7016,14 @@
               "gap": 0.3533
             }
           ],
-          "brier": 0.201523,
-          "accuracy": 0.7042,
-          "roi": 0.0349,
-          "roi_bets": 134
+          "brier": 0.200737,
+          "accuracy": 0.7063,
+          "roi": 0.0272,
+          "roi_bets": 135
         },
         "btts_no": {
-          "predictions": 142,
-          "fixture_ids": 142,
+          "predictions": 143,
+          "fixture_ids": 143,
           "calibration_bins": [
             {
               "lower": 0.3,
@@ -6844,10 +7036,10 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "predictions": 79,
-              "mean_probability": 0.456096,
-              "observed_frequency": 0.455696,
-              "gap": -0.0004
+              "predictions": 80,
+              "mean_probability": 0.456034,
+              "observed_frequency": 0.45,
+              "gap": -0.006034
             },
             {
               "lower": 0.5,
@@ -6866,14 +7058,14 @@
               "gap": -0.11285
             }
           ],
-          "brier": 0.238706,
-          "accuracy": 0.5704,
+          "brier": 0.23846,
+          "accuracy": 0.5734,
           "roi": null,
           "roi_bets": 0
         },
         "btts_over_2_5": {
-          "predictions": 142,
-          "fixture_ids": 142,
+          "predictions": 143,
+          "fixture_ids": 143,
           "calibration_bins": [
             {
               "lower": 0.2,
@@ -6894,10 +7086,10 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "predictions": 60,
-              "mean_probability": 0.440387,
-              "observed_frequency": 0.5,
-              "gap": 0.059613
+              "predictions": 61,
+              "mean_probability": 0.439921,
+              "observed_frequency": 0.508197,
+              "gap": 0.068275
             },
             {
               "lower": 0.5,
@@ -6908,14 +7100,14 @@
               "gap": 0.217475
             }
           ],
-          "brier": 0.228837,
-          "accuracy": 0.6197,
+          "brier": 0.229654,
+          "accuracy": 0.6154,
           "roi": null,
           "roi_bets": 0
         },
         "btts_yes": {
-          "predictions": 142,
-          "fixture_ids": 142,
+          "predictions": 143,
+          "fixture_ids": 143,
           "calibration_bins": [
             {
               "lower": 0.3,
@@ -6936,10 +7128,10 @@
             {
               "lower": 0.5,
               "upper": 0.6,
-              "predictions": 79,
-              "mean_probability": 0.543904,
-              "observed_frequency": 0.544304,
-              "gap": 0.0004
+              "predictions": 80,
+              "mean_probability": 0.543966,
+              "observed_frequency": 0.55,
+              "gap": 0.006034
             },
             {
               "lower": 0.6,
@@ -6950,14 +7142,14 @@
               "gap": 0.185714
             }
           ],
-          "brier": 0.238706,
-          "accuracy": 0.5704,
+          "brier": 0.23846,
+          "accuracy": 0.5734,
           "roi": null,
           "roi_bets": 0
         },
         "draw": {
-          "predictions": 142,
-          "fixture_ids": 142,
+          "predictions": 143,
+          "fixture_ids": 143,
           "calibration_bins": [
             {
               "lower": 0.1,
@@ -6970,10 +7162,10 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "predictions": 110,
-              "mean_probability": 0.263217,
-              "observed_frequency": 0.254545,
-              "gap": -0.008672
+              "predictions": 111,
+              "mean_probability": 0.263348,
+              "observed_frequency": 0.252252,
+              "gap": -0.011095
             },
             {
               "lower": 0.3,
@@ -6984,10 +7176,10 @@
               "gap": 0.036159
             }
           ],
-          "brier": 0.181746,
-          "accuracy": 0.7535,
-          "roi": -0.0812,
-          "roi_bets": 133
+          "brier": 0.181014,
+          "accuracy": 0.7552,
+          "roi": -0.0881,
+          "roi_bets": 134
         },
         "first_half_over_1_5": {
           "predictions": 15,
@@ -7074,8 +7266,8 @@
           "roi_bets": 0
         },
         "home_win": {
-          "predictions": 142,
-          "fixture_ids": 142,
+          "predictions": 143,
+          "fixture_ids": 143,
           "calibration_bins": [
             {
               "lower": 0.1,
@@ -7104,10 +7296,10 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "predictions": 44,
-              "mean_probability": 0.451273,
-              "observed_frequency": 0.409091,
-              "gap": -0.042182
+              "predictions": 45,
+              "mean_probability": 0.450667,
+              "observed_frequency": 0.422222,
+              "gap": -0.028444
             },
             {
               "lower": 0.5,
@@ -7134,14 +7326,14 @@
               "gap": 0.0477
             }
           ],
-          "brier": 0.209578,
-          "accuracy": 0.662,
-          "roi": -0.3202,
-          "roi_bets": 133
+          "brier": 0.210432,
+          "accuracy": 0.6573,
+          "roi": -0.311,
+          "roi_bets": 134
         },
         "over_2_5": {
-          "predictions": 142,
-          "fixture_ids": 142,
+          "predictions": 143,
+          "fixture_ids": 143,
           "calibration_bins": [
             {
               "lower": 0.2,
@@ -7162,10 +7354,10 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "predictions": 53,
-              "mean_probability": 0.454411,
-              "observed_frequency": 0.509434,
-              "gap": 0.055023
+              "predictions": 54,
+              "mean_probability": 0.455157,
+              "observed_frequency": 0.518519,
+              "gap": 0.063361
             },
             {
               "lower": 0.5,
@@ -7192,14 +7384,14 @@
               "gap": -0.2224
             }
           ],
-          "brier": 0.232915,
-          "accuracy": 0.5915,
-          "roi": -0.1688,
-          "roi_bets": 84
+          "brier": 0.233072,
+          "accuracy": 0.5874,
+          "roi": -0.1587,
+          "roi_bets": 85
         },
         "under_2_5": {
-          "predictions": 142,
-          "fixture_ids": 142,
+          "predictions": 143,
+          "fixture_ids": 143,
           "calibration_bins": [
             {
               "lower": 0.2,
@@ -7228,10 +7420,10 @@
             {
               "lower": 0.5,
               "upper": 0.6,
-              "predictions": 53,
-              "mean_probability": 0.545589,
-              "observed_frequency": 0.490566,
-              "gap": -0.055023
+              "predictions": 54,
+              "mean_probability": 0.544843,
+              "observed_frequency": 0.481481,
+              "gap": -0.063361
             },
             {
               "lower": 0.6,
@@ -7250,16 +7442,16 @@
               "gap": 0.2798
             }
           ],
-          "brier": 0.232915,
-          "accuracy": 0.5915,
-          "roi": 0.0067,
-          "roi_bets": 84
+          "brier": 0.233072,
+          "accuracy": 0.5874,
+          "roi": -0.0052,
+          "roi_bets": 85
         }
       },
       "La Liga 2": {
         "away_win": {
-          "predictions": 173,
-          "fixture_ids": 173,
+          "predictions": 174,
+          "fixture_ids": 174,
           "calibration_bins": [
             {
               "lower": 0.1,
@@ -7272,10 +7464,10 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "predictions": 91,
-              "mean_probability": 0.25289,
-              "observed_frequency": 0.186813,
-              "gap": -0.066077
+              "predictions": 92,
+              "mean_probability": 0.252433,
+              "observed_frequency": 0.195652,
+              "gap": -0.05678
             },
             {
               "lower": 0.3,
@@ -7294,14 +7486,14 @@
               "gap": 0.260033
             }
           ],
-          "brier": 0.185571,
-          "accuracy": 0.7225,
+          "brier": 0.188084,
+          "accuracy": 0.7184,
           "roi": -0.0975,
           "roi_bets": 143
         },
         "btts_no": {
-          "predictions": 173,
-          "fixture_ids": 173,
+          "predictions": 174,
+          "fixture_ids": 174,
           "calibration_bins": [
             {
               "lower": 0.3,
@@ -7314,10 +7506,10 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "predictions": 67,
-              "mean_probability": 0.456558,
-              "observed_frequency": 0.522388,
-              "gap": 0.06583
+              "predictions": 68,
+              "mean_probability": 0.456338,
+              "observed_frequency": 0.514706,
+              "gap": 0.058368
             },
             {
               "lower": 0.5,
@@ -7336,14 +7528,14 @@
               "gap": -0.163371
             }
           ],
-          "brier": 0.256312,
-          "accuracy": 0.4624,
+          "brier": 0.255959,
+          "accuracy": 0.4655,
           "roi": null,
           "roi_bets": 0
         },
         "btts_over_2_5": {
-          "predictions": 173,
-          "fixture_ids": 173,
+          "predictions": 174,
+          "fixture_ids": 174,
           "calibration_bins": [
             {
               "lower": 0.1,
@@ -7372,10 +7564,10 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "predictions": 45,
-              "mean_probability": 0.438289,
-              "observed_frequency": 0.444444,
-              "gap": 0.006156
+              "predictions": 46,
+              "mean_probability": 0.438365,
+              "observed_frequency": 0.456522,
+              "gap": 0.018157
             },
             {
               "lower": 0.5,
@@ -7386,14 +7578,14 @@
               "gap": -0.067669
             }
           ],
-          "brier": 0.252941,
-          "accuracy": 0.5665,
+          "brier": 0.253278,
+          "accuracy": 0.5632,
           "roi": null,
           "roi_bets": 0
         },
         "btts_yes": {
-          "predictions": 173,
-          "fixture_ids": 173,
+          "predictions": 174,
+          "fixture_ids": 174,
           "calibration_bins": [
             {
               "lower": 0.3,
@@ -7414,10 +7606,10 @@
             {
               "lower": 0.5,
               "upper": 0.6,
-              "predictions": 67,
-              "mean_probability": 0.543442,
-              "observed_frequency": 0.477612,
-              "gap": -0.06583
+              "predictions": 68,
+              "mean_probability": 0.543662,
+              "observed_frequency": 0.485294,
+              "gap": -0.058368
             },
             {
               "lower": 0.6,
@@ -7428,14 +7620,14 @@
               "gap": -0.03098
             }
           ],
-          "brier": 0.256312,
-          "accuracy": 0.4624,
+          "brier": 0.255959,
+          "accuracy": 0.4655,
           "roi": null,
           "roi_bets": 0
         },
         "draw": {
-          "predictions": 173,
-          "fixture_ids": 173,
+          "predictions": 174,
+          "fixture_ids": 174,
           "calibration_bins": [
             {
               "lower": 0.1,
@@ -7448,10 +7640,10 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "predictions": 117,
-              "mean_probability": 0.267409,
-              "observed_frequency": 0.239316,
-              "gap": -0.028092
+              "predictions": 118,
+              "mean_probability": 0.267228,
+              "observed_frequency": 0.237288,
+              "gap": -0.02994
             },
             {
               "lower": 0.3,
@@ -7462,14 +7654,14 @@
               "gap": -0.025063
             }
           ],
-          "brier": 0.19306,
-          "accuracy": 0.7399,
+          "brier": 0.192299,
+          "accuracy": 0.7414,
           "roi": -0.2045,
           "roi_bets": 144
         },
         "home_win": {
-          "predictions": 173,
-          "fixture_ids": 173,
+          "predictions": 174,
+          "fixture_ids": 174,
           "calibration_bins": [
             {
               "lower": 0.2,
@@ -7498,10 +7690,10 @@
             {
               "lower": 0.5,
               "upper": 0.6,
-              "predictions": 39,
-              "mean_probability": 0.544269,
-              "observed_frequency": 0.538462,
-              "gap": -0.005808
+              "predictions": 40,
+              "mean_probability": 0.544238,
+              "observed_frequency": 0.525,
+              "gap": -0.019238
             },
             {
               "lower": 0.6,
@@ -7512,14 +7704,14 @@
               "gap": -0.125138
             }
           ],
-          "brier": 0.242363,
-          "accuracy": 0.5549,
+          "brier": 0.242665,
+          "accuracy": 0.5517,
           "roi": -0.0811,
           "roi_bets": 143
         },
         "over_2_5": {
-          "predictions": 173,
-          "fixture_ids": 173,
+          "predictions": 174,
+          "fixture_ids": 174,
           "calibration_bins": [
             {
               "lower": 0.2,
@@ -7548,10 +7740,10 @@
             {
               "lower": 0.5,
               "upper": 0.6,
-              "predictions": 46,
-              "mean_probability": 0.538213,
-              "observed_frequency": 0.521739,
-              "gap": -0.016474
+              "predictions": 47,
+              "mean_probability": 0.538504,
+              "observed_frequency": 0.531915,
+              "gap": -0.006589
             },
             {
               "lower": 0.6,
@@ -7562,14 +7754,14 @@
               "gap": -0.058283
             }
           ],
-          "brier": 0.260517,
-          "accuracy": 0.5087,
+          "brier": 0.260173,
+          "accuracy": 0.5115,
           "roi": 0.0348,
           "roi_bets": 133
         },
         "under_2_5": {
-          "predictions": 173,
-          "fixture_ids": 173,
+          "predictions": 174,
+          "fixture_ids": 174,
           "calibration_bins": [
             {
               "lower": 0.3,
@@ -7582,10 +7774,10 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "predictions": 46,
-              "mean_probability": 0.461787,
-              "observed_frequency": 0.478261,
-              "gap": 0.016474
+              "predictions": 47,
+              "mean_probability": 0.461496,
+              "observed_frequency": 0.468085,
+              "gap": 0.006589
             },
             {
               "lower": 0.5,
@@ -7612,8 +7804,8 @@
               "gap": -0.2348
             }
           ],
-          "brier": 0.260517,
-          "accuracy": 0.5087,
+          "brier": 0.260173,
+          "accuracy": 0.5115,
           "roi": -0.1886,
           "roi_bets": 133
         }
@@ -8496,8 +8688,8 @@
           "roi_bets": 0
         },
         "away_win": {
-          "predictions": 131,
-          "fixture_ids": 131,
+          "predictions": 132,
+          "fixture_ids": 132,
           "calibration_bins": [
             {
               "lower": 0.0,
@@ -8518,10 +8710,10 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "predictions": 50,
-              "mean_probability": 0.258118,
-              "observed_frequency": 0.28,
-              "gap": 0.021882
+              "predictions": 51,
+              "mean_probability": 0.258288,
+              "observed_frequency": 0.294118,
+              "gap": 0.035829
             },
             {
               "lower": 0.3,
@@ -8556,14 +8748,14 @@
               "gap": -0.6202
             }
           ],
-          "brier": 0.191726,
-          "accuracy": 0.7176,
-          "roi": -0.131,
-          "roi_bets": 123
+          "brier": 0.194346,
+          "accuracy": 0.7121,
+          "roi": -0.1106,
+          "roi_bets": 124
         },
         "btts_no": {
-          "predictions": 131,
-          "fixture_ids": 131,
+          "predictions": 132,
+          "fixture_ids": 132,
           "calibration_bins": [
             {
               "lower": 0.3,
@@ -8576,10 +8768,10 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "predictions": 82,
-              "mean_probability": 0.44939,
-              "observed_frequency": 0.5,
-              "gap": 0.05061
+              "predictions": 83,
+              "mean_probability": 0.448987,
+              "observed_frequency": 0.506024,
+              "gap": 0.057037
             },
             {
               "lower": 0.5,
@@ -8590,14 +8782,14 @@
               "gap": -0.035289
             }
           ],
-          "brier": 0.252975,
-          "accuracy": 0.5191,
+          "brier": 0.253643,
+          "accuracy": 0.5152,
           "roi": null,
           "roi_bets": 0
         },
         "btts_over_2_5": {
-          "predictions": 131,
-          "fixture_ids": 131,
+          "predictions": 132,
+          "fixture_ids": 132,
           "calibration_bins": [
             {
               "lower": 0.2,
@@ -8618,10 +8810,10 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "predictions": 66,
-              "mean_probability": 0.448497,
-              "observed_frequency": 0.424242,
-              "gap": -0.024255
+              "predictions": 67,
+              "mean_probability": 0.448712,
+              "observed_frequency": 0.41791,
+              "gap": -0.030801
             },
             {
               "lower": 0.5,
@@ -8632,14 +8824,14 @@
               "gap": -0.1419
             }
           ],
-          "brier": 0.245396,
-          "accuracy": 0.5573,
+          "brier": 0.24516,
+          "accuracy": 0.5606,
           "roi": null,
           "roi_bets": 0
         },
         "btts_yes": {
-          "predictions": 131,
-          "fixture_ids": 131,
+          "predictions": 132,
+          "fixture_ids": 132,
           "calibration_bins": [
             {
               "lower": 0.4,
@@ -8652,10 +8844,10 @@
             {
               "lower": 0.5,
               "upper": 0.6,
-              "predictions": 82,
-              "mean_probability": 0.55061,
-              "observed_frequency": 0.5,
-              "gap": -0.05061
+              "predictions": 83,
+              "mean_probability": 0.551013,
+              "observed_frequency": 0.493976,
+              "gap": -0.057037
             },
             {
               "lower": 0.6,
@@ -8666,14 +8858,14 @@
               "gap": -0.050268
             }
           ],
-          "brier": 0.252975,
-          "accuracy": 0.5191,
+          "brier": 0.253643,
+          "accuracy": 0.5152,
           "roi": null,
           "roi_bets": 0
         },
         "draw": {
-          "predictions": 131,
-          "fixture_ids": 131,
+          "predictions": 132,
+          "fixture_ids": 132,
           "calibration_bins": [
             {
               "lower": 0.1,
@@ -8686,10 +8878,10 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "predictions": 125,
-              "mean_probability": 0.262185,
-              "observed_frequency": 0.32,
-              "gap": 0.057815
+              "predictions": 126,
+              "mean_probability": 0.262148,
+              "observed_frequency": 0.31746,
+              "gap": 0.055312
             },
             {
               "lower": 0.3,
@@ -8700,10 +8892,10 @@
               "gap": -0.3152
             }
           ],
-          "brier": 0.214113,
-          "accuracy": 0.6947,
-          "roi": 0.1041,
-          "roi_bets": 123
+          "brier": 0.212993,
+          "accuracy": 0.697,
+          "roi": 0.0952,
+          "roi_bets": 124
         },
         "first_half_over_1_5": {
           "predictions": 25,
@@ -8790,8 +8982,8 @@
           "roi_bets": 0
         },
         "home_win": {
-          "predictions": 131,
-          "fixture_ids": 131,
+          "predictions": 132,
+          "fixture_ids": 132,
           "calibration_bins": [
             {
               "lower": 0.1,
@@ -8820,10 +9012,10 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "predictions": 49,
-              "mean_probability": 0.448796,
-              "observed_frequency": 0.469388,
-              "gap": 0.020592
+              "predictions": 50,
+              "mean_probability": 0.449332,
+              "observed_frequency": 0.46,
+              "gap": 0.010668
             },
             {
               "lower": 0.5,
@@ -8850,14 +9042,14 @@
               "gap": 0.2237
             }
           ],
-          "brier": 0.231419,
-          "accuracy": 0.5954,
-          "roi": -0.0385,
-          "roi_bets": 123
+          "brier": 0.231379,
+          "accuracy": 0.5985,
+          "roi": -0.0463,
+          "roi_bets": 124
         },
         "over_2_5": {
-          "predictions": 131,
-          "fixture_ids": 131,
+          "predictions": 132,
+          "fixture_ids": 132,
           "calibration_bins": [
             {
               "lower": 0.3,
@@ -8878,10 +9070,10 @@
             {
               "lower": 0.5,
               "upper": 0.6,
-              "predictions": 61,
-              "mean_probability": 0.547302,
-              "observed_frequency": 0.47541,
-              "gap": -0.071892
+              "predictions": 62,
+              "mean_probability": 0.547458,
+              "observed_frequency": 0.467742,
+              "gap": -0.079716
             },
             {
               "lower": 0.6,
@@ -8900,14 +9092,14 @@
               "gap": 0.2525
             }
           ],
-          "brier": 0.248769,
-          "accuracy": 0.5344,
+          "brier": 0.249235,
+          "accuracy": 0.5303,
           "roi": -0.0681,
           "roi_bets": 93
         },
         "under_2_5": {
-          "predictions": 131,
-          "fixture_ids": 131,
+          "predictions": 132,
+          "fixture_ids": 132,
           "calibration_bins": [
             {
               "lower": 0.2,
@@ -8928,10 +9120,10 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "predictions": 61,
-              "mean_probability": 0.452698,
-              "observed_frequency": 0.52459,
-              "gap": 0.071892
+              "predictions": 62,
+              "mean_probability": 0.452542,
+              "observed_frequency": 0.532258,
+              "gap": 0.079716
             },
             {
               "lower": 0.5,
@@ -8950,8 +9142,8 @@
               "gap": 0.0304
             }
           ],
-          "brier": 0.248769,
-          "accuracy": 0.5344,
+          "brier": 0.249235,
+          "accuracy": 0.5303,
           "roi": -0.0468,
           "roi_bets": 93
         }
@@ -9008,8 +9200,8 @@
           "roi_bets": 0
         },
         "away_win": {
-          "predictions": 104,
-          "fixture_ids": 104,
+          "predictions": 105,
+          "fixture_ids": 105,
           "calibration_bins": [
             {
               "lower": 0.0,
@@ -9046,10 +9238,10 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "predictions": 7,
-              "mean_probability": 0.449014,
-              "observed_frequency": 0.714286,
-              "gap": 0.265271
+              "predictions": 8,
+              "mean_probability": 0.449725,
+              "observed_frequency": 0.75,
+              "gap": 0.300275
             },
             {
               "lower": 0.5,
@@ -9076,14 +9268,14 @@
               "gap": 0.257167
             }
           ],
-          "brier": 0.202418,
-          "accuracy": 0.6731,
-          "roi": 0.0834,
-          "roi_bets": 91
+          "brier": 0.203322,
+          "accuracy": 0.6667,
+          "roi": 0.0872,
+          "roi_bets": 92
         },
         "btts_no": {
-          "predictions": 104,
-          "fixture_ids": 104,
+          "predictions": 105,
+          "fixture_ids": 105,
           "calibration_bins": [
             {
               "lower": 0.3,
@@ -9104,10 +9296,10 @@
             {
               "lower": 0.5,
               "upper": 0.6,
-              "predictions": 50,
-              "mean_probability": 0.531924,
-              "observed_frequency": 0.46,
-              "gap": -0.071924
+              "predictions": 51,
+              "mean_probability": 0.53258,
+              "observed_frequency": 0.45098,
+              "gap": -0.0816
             },
             {
               "lower": 0.6,
@@ -9118,22 +9310,22 @@
               "gap": -0.62965
             }
           ],
-          "brier": 0.255896,
-          "accuracy": 0.5,
+          "brier": 0.256504,
+          "accuracy": 0.4952,
           "roi": null,
           "roi_bets": 0
         },
         "btts_over_2_5": {
-          "predictions": 104,
-          "fixture_ids": 104,
+          "predictions": 105,
+          "fixture_ids": 105,
           "calibration_bins": [
             {
               "lower": 0.2,
               "upper": 0.3,
-              "predictions": 10,
-              "mean_probability": 0.28673,
-              "observed_frequency": 0.5,
-              "gap": 0.21327
+              "predictions": 11,
+              "mean_probability": 0.287491,
+              "observed_frequency": 0.545455,
+              "gap": 0.257964
             },
             {
               "lower": 0.3,
@@ -9160,14 +9352,14 @@
               "gap": -0.1894
             }
           ],
-          "brier": 0.255953,
-          "accuracy": 0.5481,
+          "brier": 0.258248,
+          "accuracy": 0.5429,
           "roi": null,
           "roi_bets": 0
         },
         "btts_yes": {
-          "predictions": 104,
-          "fixture_ids": 104,
+          "predictions": 105,
+          "fixture_ids": 105,
           "calibration_bins": [
             {
               "lower": 0.3,
@@ -9180,10 +9372,10 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "predictions": 50,
-              "mean_probability": 0.468076,
-              "observed_frequency": 0.54,
-              "gap": 0.071924
+              "predictions": 51,
+              "mean_probability": 0.46742,
+              "observed_frequency": 0.54902,
+              "gap": 0.0816
             },
             {
               "lower": 0.5,
@@ -9202,14 +9394,14 @@
               "gap": -0.368425
             }
           ],
-          "brier": 0.255896,
-          "accuracy": 0.5,
+          "brier": 0.256504,
+          "accuracy": 0.4952,
           "roi": null,
           "roi_bets": 0
         },
         "draw": {
-          "predictions": 104,
-          "fixture_ids": 104,
+          "predictions": 105,
+          "fixture_ids": 105,
           "calibration_bins": [
             {
               "lower": 0.1,
@@ -9230,16 +9422,16 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "predictions": 17,
-              "mean_probability": 0.309465,
-              "observed_frequency": 0.235294,
-              "gap": -0.074171
+              "predictions": 18,
+              "mean_probability": 0.309222,
+              "observed_frequency": 0.222222,
+              "gap": -0.087
             }
           ],
-          "brier": 0.185988,
-          "accuracy": 0.75,
-          "roi": -0.1473,
-          "roi_bets": 91
+          "brier": 0.185103,
+          "accuracy": 0.7524,
+          "roi": -0.1565,
+          "roi_bets": 92
         },
         "first_half_over_1_5": {
           "predictions": 12,
@@ -9334,8 +9526,8 @@
           "roi_bets": 0
         },
         "home_win": {
-          "predictions": 104,
-          "fixture_ids": 104,
+          "predictions": 105,
+          "fixture_ids": 105,
           "calibration_bins": [
             {
               "lower": 0.0,
@@ -9356,10 +9548,10 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "predictions": 7,
-              "mean_probability": 0.243786,
-              "observed_frequency": 0.142857,
-              "gap": -0.100929
+              "predictions": 8,
+              "mean_probability": 0.24335,
+              "observed_frequency": 0.125,
+              "gap": -0.11835
             },
             {
               "lower": 0.3,
@@ -9402,22 +9594,22 @@
               "gap": -0.038345
             }
           ],
-          "brier": 0.199857,
-          "accuracy": 0.7115,
-          "roi": -0.2237,
-          "roi_bets": 91
+          "brier": 0.198503,
+          "accuracy": 0.7143,
+          "roi": -0.2322,
+          "roi_bets": 92
         },
         "over_2_5": {
-          "predictions": 104,
-          "fixture_ids": 104,
+          "predictions": 105,
+          "fixture_ids": 105,
           "calibration_bins": [
             {
               "lower": 0.3,
               "upper": 0.4,
-              "predictions": 12,
-              "mean_probability": 0.365533,
-              "observed_frequency": 0.5,
-              "gap": 0.134467
+              "predictions": 13,
+              "mean_probability": 0.365946,
+              "observed_frequency": 0.538462,
+              "gap": 0.172515
             },
             {
               "lower": 0.4,
@@ -9452,14 +9644,14 @@
               "gap": 0.283333
             }
           ],
-          "brier": 0.254713,
-          "accuracy": 0.5,
-          "roi": -0.0512,
-          "roi_bets": 77
+          "brier": 0.256056,
+          "accuracy": 0.4952,
+          "roi": -0.0406,
+          "roi_bets": 78
         },
         "under_2_5": {
-          "predictions": 104,
-          "fixture_ids": 104,
+          "predictions": 105,
+          "fixture_ids": 105,
           "calibration_bins": [
             {
               "lower": 0.2,
@@ -9496,16 +9688,16 @@
             {
               "lower": 0.6,
               "upper": 0.7,
-              "predictions": 12,
-              "mean_probability": 0.634467,
-              "observed_frequency": 0.5,
-              "gap": -0.134467
+              "predictions": 13,
+              "mean_probability": 0.634054,
+              "observed_frequency": 0.461538,
+              "gap": -0.172515
             }
           ],
-          "brier": 0.254713,
-          "accuracy": 0.5,
-          "roi": -0.1079,
-          "roi_bets": 77
+          "brier": 0.256056,
+          "accuracy": 0.4952,
+          "roi": -0.1194,
+          "roi_bets": 78
         }
       },
       "Serie A": {
