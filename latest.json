@@ -6,49 +6,94 @@
     "days": 4,
     "timezone": "Europe/Zurich"
   },
-  "generated_at": "2026-12-22T10:20:01.088128+00:00",
+  "generated_at": "2026-12-22T19:24:23.010468+00:00",
   "mode": "training",
   "target_daily_tips": 10,
   "daily_target_reached": false,
   "daily_tip_status": {
     "2026-12-22": {
-      "eligible": 5,
-      "selected": 5,
+      "eligible": 3,
+      "selected": 3,
       "target_reached": false,
       "target": 10,
-      "shortfall": 5,
-      "matches": 2,
-      "full_coverage_matches": 2,
-      "candidate_markets": 22,
-      "recommended_candidates": 5,
+      "shortfall": 7,
+      "matches": 1,
+      "full_coverage_matches": 1,
+      "candidate_markets": 11,
+      "recommended_candidates": 3,
       "selector_rejected": 0,
       "rejected_markets": {
-        "quality_thresholds": 7,
-        "market_not_validated": 10
+        "quality_thresholds": 3,
+        "market_not_validated": 5
       },
       "reason_codes": [
         "market_not_validated",
         "quality_thresholds",
         "insufficient_qualified_candidates",
-        "source_data_incomplete"
+        "source_data_incomplete",
+        "provider_status_not_upcoming"
       ],
       "provider_observations": 2,
       "excluded_kickoff_conflicts": 0,
-      "excluded_provider_status": 0,
+      "excluded_provider_status": 1,
       "excluded_started_matches": 0,
       "source_errors": [
-        "TheSportsDB 2026-12-22: TheSportsDB failed for all 12 requested leagues",
-        "TheSportsDB 2026-12-23: TheSportsDB failed for all 12 requested leagues"
+        "TheSportsDB 2026-12-22: TheSportsDB failed for all 12 requested leagues"
       ],
       "partial_source_failures": [
         {
           "source": "TheSportsDB",
           "query_date": "2026-12-21",
+          "league": "4344"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4328"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4329"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4399"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4335"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4400"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4332"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4394"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4401"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
           "league": "4337"
         },
         {
           "source": "TheSportsDB",
-          "query_date": "2026-12-21",
+          "query_date": "2026-12-23",
           "league": "4344"
         }
       ]
@@ -76,10 +121,60 @@
       "excluded_started_matches": 0,
       "source_errors": [
         "TheSportsDB 2026-12-22: TheSportsDB failed for all 12 requested leagues",
-        "TheSportsDB 2026-12-23: TheSportsDB failed for all 12 requested leagues",
         "TheSportsDB 2026-12-24: TheSportsDB failed for all 12 requested leagues"
       ],
-      "partial_source_failures": []
+      "partial_source_failures": [
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4328"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4329"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4399"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4335"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4400"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4332"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4394"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4401"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4337"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4344"
+        }
+      ]
     },
     "2026-12-24": {
       "eligible": 0,
@@ -103,11 +198,115 @@
       "excluded_provider_status": 0,
       "excluded_started_matches": 0,
       "source_errors": [
-        "TheSportsDB 2026-12-23: TheSportsDB failed for all 12 requested leagues",
-        "TheSportsDB 2026-12-24: TheSportsDB failed for all 12 requested leagues",
-        "TheSportsDB 2026-12-25: TheSportsDB failed for all 12 requested leagues"
+        "TheSportsDB 2026-12-24: TheSportsDB failed for all 12 requested leagues"
       ],
-      "partial_source_failures": []
+      "partial_source_failures": [
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4328"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4329"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4399"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4335"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4400"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4332"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4394"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4401"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4337"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-23",
+          "league": "4344"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4328"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4329"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4331"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4399"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4335"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4400"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4332"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4394"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4334"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4401"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4337"
+        }
+      ]
     },
     "2026-12-25": {
       "eligible": 0,
@@ -131,14 +330,63 @@
       "excluded_provider_status": 0,
       "excluded_started_matches": 0,
       "source_errors": [
-        "TheSportsDB 2026-12-24: TheSportsDB failed for all 12 requested leagues",
-        "TheSportsDB 2026-12-25: TheSportsDB failed for all 12 requested leagues"
+        "TheSportsDB 2026-12-24: TheSportsDB failed for all 12 requested leagues"
       ],
       "partial_source_failures": [
         {
           "source": "TheSportsDB",
-          "query_date": "2026-12-26",
+          "query_date": "2026-12-25",
           "league": "4328"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4329"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4331"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4399"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4335"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4400"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4332"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4394"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4334"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4401"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-25",
+          "league": "4337"
         },
         {
           "source": "TheSportsDB",
@@ -148,7 +396,7 @@
       ]
     }
   },
-  "eligible_tip_count": 5,
+  "eligible_tip_count": 3,
   "daily_tips": [
     {
       "tip_id": "espn:401885358:home_win",
@@ -156,19 +404,9 @@
       "market_id": "home_win"
     },
     {
-      "tip_id": "espn:401885363:over_2_5",
-      "match_id": "espn:401885363",
-      "market_id": "over_2_5"
-    },
-    {
       "tip_id": "espn:401885358:over_2_5",
       "match_id": "espn:401885358",
       "market_id": "over_2_5"
-    },
-    {
-      "tip_id": "espn:401885363:home_win",
-      "match_id": "espn:401885363",
-      "market_id": "home_win"
     },
     {
       "tip_id": "espn:401885358:home_scores_both_halves",
@@ -177,252 +415,6 @@
     }
   ],
   "matches": [
-    {
-      "id": "espn:401885363",
-      "league": "Portuguese Primeira Liga",
-      "model_league": "P1",
-      "league_specific_model": true,
-      "model_coverage": "full",
-      "kickoff": "2026-12-22T18:45:00+00:00",
-      "kickoff_conflict": false,
-      "home_team": "Braga",
-      "away_team": "Académico de Viseu",
-      "status": "STATUS_SCHEDULED",
-      "sources": [
-        "espn"
-      ],
-      "source_ids": {
-        "espn": "401885363"
-      },
-      "retrieved_at": "2026-12-22T10:17:52.505278+00:00",
-      "stale": false,
-      "team_mapping": {
-        "home": {
-          "external": "Braga",
-          "model": "Sp Braga",
-          "method": "alias",
-          "score": 0.97
-        },
-        "away": {
-          "external": "Académico de Viseu",
-          "model": "Academico Viseu",
-          "method": "exact",
-          "score": 1.0
-        }
-      },
-      "head_to_head": [],
-      "markets": [
-        {
-          "id": "home_win",
-          "group": "1x2",
-          "label": "1 · Braga gewinnt",
-          "probability": 0.5435,
-          "fair_odds": 1.84,
-          "bookmaker_odds": 1.47,
-          "bookmaker": "DraftKings",
-          "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-22T10:17:52.505278+00:00",
-          "value_edge": -0.2037,
-          "confidence": 0.679,
-          "readiness": "training",
-          "probability_status": "probability_ready",
-          "tip_status": "locked_no_odds_validation",
-          "calibrated": false,
-          "recommended": true,
-          "recommendation_type": "model_analysis"
-        },
-        {
-          "id": "draw",
-          "group": "1x2",
-          "label": "X · Unentschieden",
-          "probability": 0.2323,
-          "fair_odds": 4.31,
-          "bookmaker_odds": 4.5,
-          "bookmaker": "DraftKings",
-          "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-22T10:17:52.505278+00:00",
-          "value_edge": 0.0452,
-          "confidence": 0.679,
-          "readiness": "training",
-          "probability_status": "probability_ready",
-          "tip_status": "locked_no_odds_validation",
-          "calibrated": false,
-          "recommended": false,
-          "recommendation_type": null
-        },
-        {
-          "id": "away_win",
-          "group": "1x2",
-          "label": "2 · Académico de Viseu gewinnt",
-          "probability": 0.2243,
-          "fair_odds": 4.46,
-          "bookmaker_odds": 6.5,
-          "bookmaker": "DraftKings",
-          "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-22T10:17:52.505278+00:00",
-          "value_edge": 0.4577,
-          "confidence": 0.679,
-          "readiness": "training",
-          "probability_status": "locked_validation",
-          "tip_status": "locked_model_validation",
-          "calibrated": false,
-          "recommended": false,
-          "recommendation_type": null
-        },
-        {
-          "id": "over_2_5",
-          "group": "over_under",
-          "label": "Over 2,5 Tore",
-          "probability": 0.623,
-          "fair_odds": 1.61,
-          "bookmaker_odds": 1.61,
-          "bookmaker": "DraftKings",
-          "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-22T10:17:52.505278+00:00",
-          "value_edge": 0.0006,
-          "confidence": 0.679,
-          "readiness": "training",
-          "probability_status": "probability_ready",
-          "tip_status": "locked_no_odds_validation",
-          "calibrated": false,
-          "recommended": true,
-          "recommendation_type": "model_analysis"
-        },
-        {
-          "id": "under_2_5",
-          "group": "over_under",
-          "label": "Under 2,5 Tore",
-          "probability": 0.377,
-          "fair_odds": 2.65,
-          "bookmaker_odds": 2.2,
-          "bookmaker": "DraftKings",
-          "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-22T10:17:52.505278+00:00",
-          "value_edge": -0.1707,
-          "confidence": 0.679,
-          "readiness": "training",
-          "probability_status": "probability_ready",
-          "tip_status": "locked_no_odds_validation",
-          "calibrated": false,
-          "recommended": false,
-          "recommendation_type": null
-        },
-        {
-          "id": "btts_yes",
-          "group": "btts",
-          "label": "Beide Teams treffen · Ja",
-          "probability": 0.6174,
-          "fair_odds": 1.62,
-          "bookmaker_odds": null,
-          "bookmaker": null,
-          "odds_source": null,
-          "odds_retrieved_at": null,
-          "value_edge": null,
-          "confidence": 0.679,
-          "readiness": "training",
-          "probability_status": "locked_validation",
-          "tip_status": "locked_model_validation",
-          "calibrated": false,
-          "recommended": false,
-          "recommendation_type": null
-        },
-        {
-          "id": "btts_no",
-          "group": "btts",
-          "label": "Beide Teams treffen · Nein",
-          "probability": 0.3826,
-          "fair_odds": 2.61,
-          "bookmaker_odds": null,
-          "bookmaker": null,
-          "odds_source": null,
-          "odds_retrieved_at": null,
-          "value_edge": null,
-          "confidence": 0.679,
-          "readiness": "training",
-          "probability_status": "locked_validation",
-          "tip_status": "locked_model_validation",
-          "calibrated": false,
-          "recommended": false,
-          "recommendation_type": null
-        },
-        {
-          "id": "btts_over_2_5",
-          "group": "btts",
-          "label": "BTTS + Over 2,5",
-          "probability": 0.5116,
-          "fair_odds": 1.95,
-          "bookmaker_odds": null,
-          "bookmaker": null,
-          "odds_source": null,
-          "odds_retrieved_at": null,
-          "value_edge": null,
-          "confidence": 0.679,
-          "readiness": "training",
-          "probability_status": "locked_validation",
-          "tip_status": "locked_model_validation",
-          "calibrated": false,
-          "recommended": false,
-          "recommendation_type": null
-        },
-        {
-          "id": "first_half_over_1_5",
-          "group": "halves",
-          "label": "1. HZ Over 1,5",
-          "probability": 0.4244,
-          "fair_odds": 2.36,
-          "bookmaker_odds": null,
-          "bookmaker": null,
-          "odds_source": null,
-          "odds_retrieved_at": null,
-          "value_edge": null,
-          "confidence": 0.679,
-          "readiness": "training",
-          "probability_status": "locked_validation",
-          "tip_status": "locked_model_validation",
-          "calibrated": false,
-          "recommended": false,
-          "recommendation_type": null
-        },
-        {
-          "id": "home_scores_both_halves",
-          "group": "halves",
-          "label": "Braga trifft in beiden HZ",
-          "probability": 0.3858,
-          "fair_odds": 2.59,
-          "bookmaker_odds": null,
-          "bookmaker": null,
-          "odds_source": null,
-          "odds_retrieved_at": null,
-          "value_edge": null,
-          "confidence": 0.679,
-          "readiness": "training",
-          "probability_status": "probability_ready",
-          "tip_status": "locked_no_odds_validation",
-          "calibrated": false,
-          "recommended": false,
-          "recommendation_type": null
-        },
-        {
-          "id": "away_scores_both_halves",
-          "group": "halves",
-          "label": "Académico de Viseu trifft in beiden HZ",
-          "probability": 0.2077,
-          "fair_odds": 4.82,
-          "bookmaker_odds": null,
-          "bookmaker": null,
-          "odds_source": null,
-          "odds_retrieved_at": null,
-          "value_edge": null,
-          "confidence": 0.679,
-          "readiness": "training",
-          "probability_status": "probability_ready",
-          "tip_status": "locked_no_odds_validation",
-          "calibrated": false,
-          "recommended": false,
-          "recommendation_type": null
-        }
-      ]
-    },
     {
       "id": "espn:401885358",
       "league": "Portuguese Primeira Liga",
@@ -440,7 +432,7 @@
       "source_ids": {
         "espn": "401885358"
       },
-      "retrieved_at": "2026-12-22T10:17:52.505278+00:00",
+      "retrieved_at": "2026-12-22T19:22:11.737095+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -565,11 +557,11 @@
           "label": "1 · Sporting CP gewinnt",
           "probability": 0.7905,
           "fair_odds": 1.27,
-          "bookmaker_odds": 1.18,
+          "bookmaker_odds": 1.17,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-22T10:17:52.505278+00:00",
-          "value_edge": -0.0658,
+          "odds_retrieved_at": "2026-12-22T19:22:11.737095+00:00",
+          "value_edge": -0.0777,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -587,7 +579,7 @@
           "bookmaker_odds": 8.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-22T10:17:52.505278+00:00",
+          "odds_retrieved_at": "2026-12-22T19:22:11.737095+00:00",
           "value_edge": 0.0578,
           "confidence": 0.679,
           "readiness": "training",
@@ -603,11 +595,11 @@
           "label": "2 · Estoril gewinnt",
           "probability": 0.0773,
           "fair_odds": 12.94,
-          "bookmaker_odds": 12.0,
+          "bookmaker_odds": 13.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-22T10:17:52.505278+00:00",
-          "value_edge": -0.0727,
+          "odds_retrieved_at": "2026-12-22T19:22:11.737095+00:00",
+          "value_edge": 0.0045,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "locked_validation",
@@ -778,7 +770,7 @@
     "quote_type": "fair_model_odds",
     "risk_profile": "aggressive",
     "correlation_control": "one_market_per_match_and_max_three_per_league",
-    "eligible_candidates": 12,
+    "eligible_candidates": 6,
     "legs": [],
     "real_money_status": "locked_model_validation",
     "separate_from_daily_tips": true,
@@ -791,7 +783,7 @@
         "quote_type": "fair_model_odds",
         "risk_profile": "aggressive",
         "correlation_control": "one_market_per_match_and_max_three_per_league",
-        "eligible_candidates": 12,
+        "eligible_candidates": 6,
         "legs": []
       },
       "2026-12-23": {
@@ -839,17 +831,112 @@
       {
         "source": "TheSportsDB",
         "query_date": "2026-12-21",
-        "league": "4337"
-      },
-      {
-        "source": "TheSportsDB",
-        "query_date": "2026-12-21",
         "league": "4344"
       },
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-26",
+        "query_date": "2026-12-23",
         "league": "4328"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-23",
+        "league": "4329"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-23",
+        "league": "4399"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-23",
+        "league": "4335"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-23",
+        "league": "4400"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-23",
+        "league": "4332"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-23",
+        "league": "4394"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-23",
+        "league": "4401"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-23",
+        "league": "4337"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-23",
+        "league": "4344"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4328"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4329"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4331"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4399"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4335"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4400"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4332"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4394"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4334"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4401"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-25",
+        "league": "4337"
       },
       {
         "source": "TheSportsDB",
@@ -863,23 +950,30 @@
     "api_football_fixtures": 0,
     "api_football_odds": 0,
     "api_football_state": "not_configured",
-    "espn_fixtures": 22,
-    "espn_odds": 104,
+    "espn_fixtures": 21,
+    "espn_odds": 99,
     "openligadb_fixtures": 0,
     "openfootball_fixtures": 19,
-    "thesportsdb_fixtures": 4,
+    "thesportsdb_fixtures": 7,
     "thesportsdb_confirmed_fixtures": 0,
     "thesportsdb_failed_leagues": [
       "4328",
+      "4329",
+      "4331",
+      "4332",
+      "4334",
+      "4335",
       "4337",
-      "4344"
+      "4344",
+      "4394",
+      "4399",
+      "4400",
+      "4401"
     ],
-    "merged_fixtures": 2,
+    "merged_fixtures": 1,
     "errors": [
       "TheSportsDB 2026-12-22: TheSportsDB failed for all 12 requested leagues",
-      "TheSportsDB 2026-12-23: TheSportsDB failed for all 12 requested leagues",
-      "TheSportsDB 2026-12-24: TheSportsDB failed for all 12 requested leagues",
-      "TheSportsDB 2026-12-25: TheSportsDB failed for all 12 requested leagues"
+      "TheSportsDB 2026-12-24: TheSportsDB failed for all 12 requested leagues"
     ]
   },
   "training": {
@@ -907,11 +1001,11 @@
   },
   "live_evaluation": {
     "schema_version": 1,
-    "generated_at": "2026-12-22T10:17:56.086064+00:00",
-    "total_predictions": 19952,
+    "generated_at": "2026-12-22T19:22:16.005727+00:00",
+    "total_predictions": 19874,
     "settled_predictions": 19660,
-    "pending_predictions": 292,
-    "excluded_predictions": 6404,
+    "pending_predictions": 214,
+    "excluded_predictions": 6482,
     "identity_audit": [
       {
         "kept_prediction_id": "espn:401876472:home_win",
@@ -2127,7 +2221,7 @@
     ],
     "excluded_duplicate_or_conflicting_predictions": 173,
     "excluded_late_publications": 22,
-    "excluded_missing_half_time": 5505,
+    "excluded_missing_half_time": 5583,
     "excluded_missing_final_result": 704,
     "all": {
       "predictions": 19660,
