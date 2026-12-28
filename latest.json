@@ -6,7 +6,7 @@
     "days": 4,
     "timezone": "Europe/Zurich"
   },
-  "generated_at": "2026-12-28T01:10:34.703663+00:00",
+  "generated_at": "2026-12-28T11:37:38.744163+00:00",
   "mode": "training",
   "target_daily_tips": 10,
   "daily_target_reached": false,
@@ -36,86 +36,19 @@
       "excluded_kickoff_conflicts": 0,
       "excluded_provider_status": 0,
       "excluded_started_matches": 0,
-      "source_errors": [],
+      "source_errors": [
+        "TheSportsDB 2026-12-28: TheSportsDB failed for all 12 requested leagues",
+        "TheSportsDB 2026-12-29: TheSportsDB failed for all 12 requested leagues"
+      ],
       "partial_source_failures": [
         {
           "source": "TheSportsDB",
-          "query_date": "2026-12-28",
-          "league": "4332"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-28",
-          "league": "4394"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-28",
-          "league": "4334"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-28",
+          "query_date": "2026-12-27",
           "league": "4337"
         },
         {
           "source": "TheSportsDB",
-          "query_date": "2026-12-28",
-          "league": "4344"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4329"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4331"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4399"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4335"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4400"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4332"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4394"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4334"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4401"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4337"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
+          "query_date": "2026-12-27",
           "league": "4344"
         }
       ]
@@ -138,95 +71,16 @@
       "reason_codes": [
         "conflicting_kickoff_times"
       ],
-      "provider_observations": 35,
+      "provider_observations": 32,
       "excluded_kickoff_conflicts": 1,
       "excluded_provider_status": 0,
       "excluded_started_matches": 0,
       "source_errors": [
+        "TheSportsDB 2026-12-28: TheSportsDB failed for all 12 requested leagues",
+        "TheSportsDB 2026-12-29: TheSportsDB failed for all 12 requested leagues",
         "TheSportsDB 2026-12-30: TheSportsDB failed for all 12 requested leagues"
       ],
-      "partial_source_failures": [
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-28",
-          "league": "4332"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-28",
-          "league": "4394"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-28",
-          "league": "4334"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-28",
-          "league": "4337"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-28",
-          "league": "4344"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4329"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4331"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4399"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4335"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4400"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4332"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4394"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4334"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4401"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4337"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4344"
-        }
-      ]
+      "partial_source_failures": []
     },
     "2026-12-30": {
       "eligible": 24,
@@ -249,64 +103,54 @@
       "excluded_provider_status": 0,
       "excluded_started_matches": 0,
       "source_errors": [
-        "TheSportsDB 2026-12-30: TheSportsDB failed for all 12 requested leagues",
-        "TheSportsDB 2026-12-31: TheSportsDB failed for all 12 requested leagues"
+        "TheSportsDB 2026-12-29: TheSportsDB failed for all 12 requested leagues",
+        "TheSportsDB 2026-12-30: TheSportsDB failed for all 12 requested leagues"
       ],
       "partial_source_failures": [
         {
           "source": "TheSportsDB",
-          "query_date": "2026-12-29",
+          "query_date": "2026-12-31",
+          "league": "4328"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-31",
           "league": "4329"
         },
         {
           "source": "TheSportsDB",
-          "query_date": "2026-12-29",
+          "query_date": "2026-12-31",
           "league": "4331"
         },
         {
           "source": "TheSportsDB",
-          "query_date": "2026-12-29",
+          "query_date": "2026-12-31",
           "league": "4399"
         },
         {
           "source": "TheSportsDB",
-          "query_date": "2026-12-29",
+          "query_date": "2026-12-31",
           "league": "4335"
         },
         {
           "source": "TheSportsDB",
-          "query_date": "2026-12-29",
+          "query_date": "2026-12-31",
           "league": "4400"
         },
         {
           "source": "TheSportsDB",
-          "query_date": "2026-12-29",
+          "query_date": "2026-12-31",
           "league": "4332"
         },
         {
           "source": "TheSportsDB",
-          "query_date": "2026-12-29",
+          "query_date": "2026-12-31",
           "league": "4394"
         },
         {
           "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4334"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
+          "query_date": "2026-12-31",
           "league": "4401"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4337"
-        },
-        {
-          "source": "TheSportsDB",
-          "query_date": "2026-12-29",
-          "league": "4344"
         }
       ]
     },
@@ -332,29 +176,53 @@
       "excluded_provider_status": 0,
       "excluded_started_matches": 0,
       "source_errors": [
-        "TheSportsDB 2026-12-30: TheSportsDB failed for all 12 requested leagues",
-        "TheSportsDB 2026-12-31: TheSportsDB failed for all 12 requested leagues"
+        "TheSportsDB 2026-12-30: TheSportsDB failed for all 12 requested leagues"
       ],
       "partial_source_failures": [
         {
           "source": "TheSportsDB",
-          "query_date": "2027-01-01",
+          "query_date": "2026-12-31",
+          "league": "4328"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-31",
+          "league": "4329"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-31",
           "league": "4331"
         },
         {
           "source": "TheSportsDB",
-          "query_date": "2027-01-01",
+          "query_date": "2026-12-31",
           "league": "4399"
         },
         {
           "source": "TheSportsDB",
-          "query_date": "2027-01-01",
+          "query_date": "2026-12-31",
+          "league": "4335"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-31",
           "league": "4400"
         },
         {
           "source": "TheSportsDB",
-          "query_date": "2027-01-01",
+          "query_date": "2026-12-31",
           "league": "4332"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-31",
+          "league": "4394"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2026-12-31",
+          "league": "4401"
         },
         {
           "source": "TheSportsDB",
@@ -370,6 +238,16 @@
           "source": "TheSportsDB",
           "query_date": "2027-01-01",
           "league": "4401"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2027-01-01",
+          "league": "4337"
+        },
+        {
+          "source": "TheSportsDB",
+          "query_date": "2027-01-01",
+          "league": "4344"
         }
       ]
     }
@@ -397,9 +275,14 @@
       "market_id": "under_2_5"
     },
     {
-      "tip_id": "espn:401879192:under_2_5",
+      "tip_id": "espn:401879672:over_2_5",
+      "match_id": "espn:401879672",
+      "market_id": "over_2_5"
+    },
+    {
+      "tip_id": "espn:401879192:draw",
       "match_id": "espn:401879192",
-      "market_id": "under_2_5"
+      "market_id": "draw"
     },
     {
       "tip_id": "espn:401879666:over_2_5",
@@ -439,11 +322,6 @@
     {
       "tip_id": "espn:401879667:under_2_5",
       "match_id": "espn:401879667",
-      "market_id": "under_2_5"
-    },
-    {
-      "tip_id": "espn:401879669:under_2_5",
-      "match_id": "espn:401879669",
       "market_id": "under_2_5"
     },
     {
@@ -515,7 +393,7 @@
       "source_ids": {
         "espn": "401885354"
       },
-      "retrieved_at": "2026-12-28T01:08:23.827176+00:00",
+      "retrieved_at": "2026-12-28T11:35:29.757357+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -600,11 +478,11 @@
           "label": "1 · Maritimo gewinnt",
           "probability": 0.2656,
           "fair_odds": 3.76,
-          "bookmaker_odds": 4.8,
+          "bookmaker_odds": 5.25,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:23.827176+00:00",
-          "value_edge": 0.275,
+          "odds_retrieved_at": "2026-12-28T11:35:29.757357+00:00",
+          "value_edge": 0.3946,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -619,11 +497,11 @@
           "label": "X · Unentschieden",
           "probability": 0.2721,
           "fair_odds": 3.68,
-          "bookmaker_odds": 3.8,
+          "bookmaker_odds": 4.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:23.827176+00:00",
-          "value_edge": 0.0339,
+          "odds_retrieved_at": "2026-12-28T11:35:29.757357+00:00",
+          "value_edge": 0.0883,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -638,11 +516,11 @@
           "label": "2 · Braga gewinnt",
           "probability": 0.4623,
           "fair_odds": 2.16,
-          "bookmaker_odds": 1.71,
+          "bookmaker_odds": 1.62,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:23.827176+00:00",
-          "value_edge": -0.2075,
+          "odds_retrieved_at": "2026-12-28T11:35:29.757357+00:00",
+          "value_edge": -0.2488,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "locked_validation",
@@ -657,11 +535,11 @@
           "label": "Over 2,5 Tore",
           "probability": 0.4995,
           "fair_odds": 2.0,
-          "bookmaker_odds": 1.83,
+          "bookmaker_odds": 1.77,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:23.827176+00:00",
-          "value_edge": -0.0843,
+          "odds_retrieved_at": "2026-12-28T11:35:29.757357+00:00",
+          "value_edge": -0.1163,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -676,11 +554,11 @@
           "label": "Under 2,5 Tore",
           "probability": 0.5005,
           "fair_odds": 2.0,
-          "bookmaker_odds": 1.91,
+          "bookmaker_odds": 1.95,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:23.827176+00:00",
-          "value_edge": -0.0445,
+          "odds_retrieved_at": "2026-12-28T11:35:29.757357+00:00",
+          "value_edge": -0.0228,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -822,7 +700,7 @@
       "source_ids": {
         "espn": "401885355"
       },
-      "retrieved_at": "2026-12-28T01:08:23.827176+00:00",
+      "retrieved_at": "2026-12-28T11:35:29.757357+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -947,11 +825,11 @@
           "label": "1 · Gil Vicente gewinnt",
           "probability": 0.4942,
           "fair_odds": 2.02,
-          "bookmaker_odds": 2.1,
+          "bookmaker_odds": 2.05,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:23.827176+00:00",
-          "value_edge": 0.0379,
+          "odds_retrieved_at": "2026-12-28T11:35:29.757357+00:00",
+          "value_edge": 0.0132,
           "confidence": 0.7,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -966,11 +844,11 @@
           "label": "X · Unentschieden",
           "probability": 0.2718,
           "fair_odds": 3.68,
-          "bookmaker_odds": 3.3,
+          "bookmaker_odds": 3.25,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:23.827176+00:00",
-          "value_edge": -0.1032,
+          "odds_retrieved_at": "2026-12-28T11:35:29.757357+00:00",
+          "value_edge": -0.1168,
           "confidence": 0.7,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -985,11 +863,11 @@
           "label": "2 · Arouca gewinnt",
           "probability": 0.234,
           "fair_odds": 4.27,
-          "bookmaker_odds": 3.55,
+          "bookmaker_odds": 3.75,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:23.827176+00:00",
-          "value_edge": -0.1692,
+          "odds_retrieved_at": "2026-12-28T11:35:29.757357+00:00",
+          "value_edge": -0.1224,
           "confidence": 0.7,
           "readiness": "training",
           "probability_status": "locked_validation",
@@ -1004,11 +882,11 @@
           "label": "Over 2,5 Tore",
           "probability": 0.4776,
           "fair_odds": 2.09,
-          "bookmaker_odds": 2.05,
+          "bookmaker_odds": 2.1,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:23.827176+00:00",
-          "value_edge": -0.0209,
+          "odds_retrieved_at": "2026-12-28T11:35:29.757357+00:00",
+          "value_edge": 0.003,
           "confidence": 0.7,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -1023,11 +901,11 @@
           "label": "Under 2,5 Tore",
           "probability": 0.5224,
           "fair_odds": 1.91,
-          "bookmaker_odds": 1.71,
+          "bookmaker_odds": 1.69,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:23.827176+00:00",
-          "value_edge": -0.1045,
+          "odds_retrieved_at": "2026-12-28T11:35:29.757357+00:00",
+          "value_edge": -0.1173,
           "confidence": 0.7,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -1169,7 +1047,7 @@
       "source_ids": {
         "espn": "401885352"
       },
-      "retrieved_at": "2026-12-28T01:08:23.827176+00:00",
+      "retrieved_at": "2026-12-28T11:35:29.757357+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -1254,11 +1132,11 @@
           "label": "1 · FC Porto gewinnt",
           "probability": 0.7108,
           "fair_odds": 1.41,
-          "bookmaker_odds": 1.1,
+          "bookmaker_odds": 1.09,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:23.827176+00:00",
-          "value_edge": -0.2182,
+          "odds_retrieved_at": "2026-12-28T11:35:29.757357+00:00",
+          "value_edge": -0.2246,
           "confidence": 0.7,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -1273,11 +1151,11 @@
           "label": "X · Unentschieden",
           "probability": 0.2134,
           "fair_odds": 4.69,
-          "bookmaker_odds": 10.0,
+          "bookmaker_odds": 10.5,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:23.827176+00:00",
-          "value_edge": 1.1345,
+          "odds_retrieved_at": "2026-12-28T11:35:29.757357+00:00",
+          "value_edge": 1.2412,
           "confidence": 0.7,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -1292,11 +1170,11 @@
           "label": "2 · C.D. Nacional gewinnt",
           "probability": 0.0758,
           "fair_odds": 13.19,
-          "bookmaker_odds": 19.0,
+          "bookmaker_odds": 21.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:23.827176+00:00",
-          "value_edge": 0.4403,
+          "odds_retrieved_at": "2026-12-28T11:35:29.757357+00:00",
+          "value_edge": 0.5919,
           "confidence": 0.7,
           "readiness": "training",
           "probability_status": "locked_validation",
@@ -1478,7 +1356,7 @@
         "espn": "401879666",
         "openfootball": "af51cdd21eb8e25792be"
       },
-      "retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.384835+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -1526,7 +1404,7 @@
           "bookmaker_odds": 1.8,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.2828,
           "confidence": 0.729,
           "readiness": "training",
@@ -1545,7 +1423,7 @@
           "bookmaker_odds": 3.7,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.0016,
           "confidence": 0.729,
           "readiness": "training",
@@ -1564,7 +1442,7 @@
           "bookmaker_odds": 4.6,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.5258,
           "confidence": 0.729,
           "readiness": "training",
@@ -1583,7 +1461,7 @@
           "bookmaker_odds": 2.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.071,
           "confidence": 0.729,
           "readiness": "training",
@@ -1602,7 +1480,7 @@
           "bookmaker_odds": 1.8,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.1639,
           "confidence": 0.729,
           "readiness": "training",
@@ -1745,7 +1623,7 @@
       "source_ids": {
         "espn": "401885357"
       },
-      "retrieved_at": "2026-12-28T01:08:31.449487+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.890561+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -1853,7 +1731,7 @@
           "bookmaker_odds": 3.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:31.449487+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.890561+00:00",
           "value_edge": -0.2019,
           "confidence": 0.7,
           "readiness": "training",
@@ -1872,7 +1750,7 @@
           "bookmaker_odds": 3.35,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:31.449487+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.890561+00:00",
           "value_edge": 0.0234,
           "confidence": 0.7,
           "readiness": "training",
@@ -1891,7 +1769,7 @@
           "bookmaker_odds": 2.3,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:31.449487+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.890561+00:00",
           "value_edge": -0.0145,
           "confidence": 0.7,
           "readiness": "training",
@@ -1910,7 +1788,7 @@
           "bookmaker_odds": 2.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:31.449487+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.890561+00:00",
           "value_edge": -0.2336,
           "confidence": 0.7,
           "readiness": "training",
@@ -1929,7 +1807,7 @@
           "bookmaker_odds": 1.71,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:31.449487+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.890561+00:00",
           "value_edge": 0.0573,
           "confidence": 0.7,
           "readiness": "training",
@@ -2068,15 +1946,13 @@
       "status": "STATUS_SCHEDULED",
       "sources": [
         "espn",
-        "openfootball",
-        "thesportsdb"
+        "openfootball"
       ],
       "source_ids": {
         "espn": "401879190",
-        "openfootball": "16cf6134942a1cddc8cd",
-        "thesportsdb": "2494177"
+        "openfootball": "16cf6134942a1cddc8cd"
       },
-      "retrieved_at": "2026-12-28T01:08:32.375609+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.324327+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -2141,11 +2017,11 @@
           "label": "1 · Hull City gewinnt",
           "probability": 0.5398,
           "fair_odds": 1.85,
-          "bookmaker_odds": 4.7,
+          "bookmaker_odds": 4.3,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
-          "value_edge": 1.5369,
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
+          "value_edge": 1.321,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -2160,11 +2036,11 @@
           "label": "X · Unentschieden",
           "probability": 0.2537,
           "fair_odds": 3.94,
-          "bookmaker_odds": 3.65,
+          "bookmaker_odds": 3.55,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
-          "value_edge": -0.0739,
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
+          "value_edge": -0.0993,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -2179,11 +2055,11 @@
           "label": "2 · Leeds United gewinnt",
           "probability": 0.2065,
           "fair_odds": 4.84,
-          "bookmaker_odds": 1.8,
+          "bookmaker_odds": 1.87,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
-          "value_edge": -0.6283,
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
+          "value_edge": -0.6139,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -2201,7 +2077,7 @@
           "bookmaker_odds": 2.05,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
           "value_edge": 0.0612,
           "confidence": 0.729,
           "readiness": "training",
@@ -2220,7 +2096,7 @@
           "bookmaker_odds": 1.77,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
           "value_edge": -0.1466,
           "confidence": 0.729,
           "readiness": "training",
@@ -2359,15 +2235,13 @@
       "status": "STATUS_SCHEDULED",
       "sources": [
         "espn",
-        "openfootball",
-        "thesportsdb"
+        "openfootball"
       ],
       "source_ids": {
         "espn": "401879186",
-        "openfootball": "e70ff0c270273630655f",
-        "thesportsdb": "2494174"
+        "openfootball": "e70ff0c270273630655f"
       },
-      "retrieved_at": "2026-12-28T01:08:32.375609+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.324327+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -2492,11 +2366,11 @@
           "label": "1 · Tottenham Hotspur gewinnt",
           "probability": 0.3242,
           "fair_odds": 3.08,
-          "bookmaker_odds": 2.8,
+          "bookmaker_odds": 2.9,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
-          "value_edge": -0.0923,
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
+          "value_edge": -0.0599,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -2514,7 +2388,7 @@
           "bookmaker_odds": 3.4,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
           "value_edge": -0.1602,
           "confidence": 0.729,
           "readiness": "training",
@@ -2530,11 +2404,11 @@
           "label": "2 · Brighton & Hove Albion gewinnt",
           "probability": 0.4288,
           "fair_odds": 2.33,
-          "bookmaker_odds": 2.55,
+          "bookmaker_odds": 2.45,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
-          "value_edge": 0.0935,
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
+          "value_edge": 0.0506,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -2552,7 +2426,7 @@
           "bookmaker_odds": 1.8,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
           "value_edge": 0.1326,
           "confidence": 0.729,
           "readiness": "training",
@@ -2571,7 +2445,7 @@
           "bookmaker_odds": 2.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
           "value_edge": -0.2584,
           "confidence": 0.729,
           "readiness": "training",
@@ -2716,7 +2590,7 @@
         "espn": "401879676",
         "openfootball": "9be7cae7cb8a33cb9c58"
       },
-      "retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.384835+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -2844,7 +2718,7 @@
           "bookmaker_odds": 3.15,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.5912,
           "confidence": 0.729,
           "readiness": "training",
@@ -2863,7 +2737,7 @@
           "bookmaker_odds": 3.4,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.0427,
           "confidence": 0.729,
           "readiness": "training",
@@ -2882,7 +2756,7 @@
           "bookmaker_odds": 2.3,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.5094,
           "confidence": 0.729,
           "readiness": "training",
@@ -2898,11 +2772,11 @@
           "label": "Over 2,5 Tore",
           "probability": 0.4252,
           "fair_odds": 2.35,
-          "bookmaker_odds": 2.1,
+          "bookmaker_odds": 2.05,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
-          "value_edge": -0.107,
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
+          "value_edge": -0.1283,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -2917,11 +2791,11 @@
           "label": "Under 2,5 Tore",
           "probability": 0.5748,
           "fair_odds": 1.74,
-          "bookmaker_odds": 1.74,
+          "bookmaker_odds": 1.77,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
-          "value_edge": 0.0005,
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
+          "value_edge": 0.0169,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -3065,7 +2939,7 @@
         "espn": "401879675",
         "openfootball": "c57cddb15da4552bcf8c"
       },
-      "retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.384835+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -3092,7 +2966,7 @@
           "bookmaker_odds": 2.3,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.1947,
           "confidence": 0.729,
           "readiness": "training",
@@ -3111,7 +2985,7 @@
           "bookmaker_odds": 3.45,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.0051,
           "confidence": 0.729,
           "readiness": "training",
@@ -3130,7 +3004,7 @@
           "bookmaker_odds": 3.1,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.4042,
           "confidence": 0.729,
           "readiness": "training",
@@ -3149,7 +3023,7 @@
           "bookmaker_odds": 1.87,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.2835,
           "confidence": 0.729,
           "readiness": "training",
@@ -3165,11 +3039,11 @@
           "label": "Under 2,5 Tore",
           "probability": 0.6167,
           "fair_odds": 1.62,
-          "bookmaker_odds": 1.91,
+          "bookmaker_odds": 1.87,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
-          "value_edge": 0.1774,
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
+          "value_edge": 0.153,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -3313,7 +3187,7 @@
         "espn": "401879674",
         "openfootball": "1c9405677401e2d9d40b"
       },
-      "retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.384835+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -3401,7 +3275,7 @@
           "bookmaker_odds": 3.3,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.0588,
           "confidence": 0.729,
           "readiness": "training",
@@ -3420,7 +3294,7 @@
           "bookmaker_odds": 3.4,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.0456,
           "confidence": 0.729,
           "readiness": "training",
@@ -3439,7 +3313,7 @@
           "bookmaker_odds": 2.25,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.1639,
           "confidence": 0.729,
           "readiness": "training",
@@ -3458,7 +3332,7 @@
           "bookmaker_odds": 2.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.2138,
           "confidence": 0.729,
           "readiness": "training",
@@ -3477,7 +3351,7 @@
           "bookmaker_odds": 1.8,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.0925,
           "confidence": 0.729,
           "readiness": "training",
@@ -3622,7 +3496,7 @@
         "espn": "401879673",
         "openfootball": "5f2e74751aeaecd50690"
       },
-      "retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.384835+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -3649,7 +3523,7 @@
           "bookmaker_odds": 1.38,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.2959,
           "confidence": 0.729,
           "readiness": "training",
@@ -3668,7 +3542,7 @@
           "bookmaker_odds": 5.5,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.5198,
           "confidence": 0.729,
           "readiness": "training",
@@ -3687,7 +3561,7 @@
           "bookmaker_odds": 7.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.506,
           "confidence": 0.729,
           "readiness": "training",
@@ -3870,7 +3744,7 @@
         "espn": "401879672",
         "openfootball": "a312ffa337d9c669668a"
       },
-      "retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.384835+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -3938,7 +3812,7 @@
           "bookmaker_odds": 2.1,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.084,
           "confidence": 0.75,
           "readiness": "training",
@@ -3957,7 +3831,7 @@
           "bookmaker_odds": 3.4,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.122,
           "confidence": 0.75,
           "readiness": "training",
@@ -3976,7 +3850,7 @@
           "bookmaker_odds": 3.65,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.1766,
           "confidence": 0.75,
           "readiness": "training",
@@ -3992,18 +3866,18 @@
           "label": "Over 2,5 Tore",
           "probability": 0.5206,
           "fair_odds": 1.92,
-          "bookmaker_odds": 2.0,
+          "bookmaker_odds": 2.1,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
-          "value_edge": 0.0411,
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
+          "value_edge": 0.0932,
           "confidence": 0.75,
           "readiness": "training",
           "probability_status": "probability_ready",
           "tip_status": "paper_test_candidate",
           "calibrated": false,
           "recommended": true,
-          "recommendation_type": "model_analysis"
+          "recommendation_type": "value_paper_tip"
         },
         {
           "id": "under_2_5",
@@ -4011,11 +3885,11 @@
           "label": "Under 2,5 Tore",
           "probability": 0.4794,
           "fair_odds": 2.09,
-          "bookmaker_odds": 1.77,
+          "bookmaker_odds": 1.71,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
-          "value_edge": -0.1517,
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
+          "value_edge": -0.1781,
           "confidence": 0.75,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -4159,7 +4033,7 @@
         "espn": "401879671",
         "openfootball": "4b86df547b3ca5155caf"
       },
-      "retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.384835+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -4207,7 +4081,7 @@
           "bookmaker_odds": 1.51,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.2983,
           "confidence": 0.729,
           "readiness": "training",
@@ -4226,7 +4100,7 @@
           "bookmaker_odds": 4.6,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.2596,
           "confidence": 0.729,
           "readiness": "training",
@@ -4245,7 +4119,7 @@
           "bookmaker_odds": 6.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.5738,
           "confidence": 0.729,
           "readiness": "training",
@@ -4264,7 +4138,7 @@
           "bookmaker_odds": 1.59,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.2205,
           "confidence": 0.729,
           "readiness": "training",
@@ -4283,7 +4157,7 @@
           "bookmaker_odds": 2.35,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.1966,
           "confidence": 0.729,
           "readiness": "training",
@@ -4428,7 +4302,7 @@
         "espn": "401879669",
         "openfootball": "4ba8c3eea96184aebc51"
       },
-      "retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.384835+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -4556,7 +4430,7 @@
           "bookmaker_odds": 2.25,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.015,
           "confidence": 0.729,
           "readiness": "training",
@@ -4575,7 +4449,7 @@
           "bookmaker_odds": 3.6,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.0499,
           "confidence": 0.729,
           "readiness": "training",
@@ -4594,7 +4468,7 @@
           "bookmaker_odds": 3.05,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.2153,
           "confidence": 0.729,
           "readiness": "training",
@@ -4613,7 +4487,7 @@
           "bookmaker_odds": 1.71,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.273,
           "confidence": 0.729,
           "readiness": "training",
@@ -4632,7 +4506,7 @@
           "bookmaker_odds": 2.1,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.2094,
           "confidence": 0.729,
           "readiness": "training",
@@ -4777,7 +4651,7 @@
         "espn": "401879668",
         "openfootball": "90c380faa3804bced1f5"
       },
-      "retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.384835+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -4825,7 +4699,7 @@
           "bookmaker_odds": 6.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 1.341,
           "confidence": 0.729,
           "readiness": "training",
@@ -4844,7 +4718,7 @@
           "bookmaker_odds": 4.5,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.18,
           "confidence": 0.729,
           "readiness": "training",
@@ -4863,7 +4737,7 @@
           "bookmaker_odds": 1.5,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.4786,
           "confidence": 0.729,
           "readiness": "training",
@@ -4882,7 +4756,7 @@
           "bookmaker_odds": 1.67,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.0503,
           "confidence": 0.729,
           "readiness": "training",
@@ -4901,7 +4775,7 @@
           "bookmaker_odds": 2.15,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.0751,
           "confidence": 0.729,
           "readiness": "training",
@@ -5046,7 +4920,7 @@
         "espn": "401879667",
         "openfootball": "94a7f7d55bfb00359130"
       },
-      "retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.384835+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -5171,11 +5045,11 @@
           "label": "1 · West Bromwich Albion gewinnt",
           "probability": 0.4829,
           "fair_odds": 2.07,
-          "bookmaker_odds": 1.36,
+          "bookmaker_odds": 1.38,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
-          "value_edge": -0.3415,
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
+          "value_edge": -0.3314,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -5190,11 +5064,11 @@
           "label": "X · Unentschieden",
           "probability": 0.2876,
           "fair_odds": 3.48,
-          "bookmaker_odds": 5.0,
+          "bookmaker_odds": 4.9,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
-          "value_edge": 0.4382,
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
+          "value_edge": 0.4095,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "locked_validation",
@@ -5212,7 +5086,7 @@
           "bookmaker_odds": 8.5,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.9506,
           "confidence": 0.729,
           "readiness": "training",
@@ -5228,11 +5102,11 @@
           "label": "Over 2,5 Tore",
           "probability": 0.4187,
           "fair_odds": 2.39,
-          "bookmaker_odds": 1.77,
+          "bookmaker_odds": 1.8,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
-          "value_edge": -0.2593,
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
+          "value_edge": -0.2464,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -5250,7 +5124,7 @@
           "bookmaker_odds": 2.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": 0.1627,
           "confidence": 0.729,
           "readiness": "training",
@@ -5389,15 +5263,13 @@
       "status": "STATUS_SCHEDULED",
       "sources": [
         "espn",
-        "openfootball",
-        "thesportsdb"
+        "openfootball"
       ],
       "source_ids": {
         "espn": "401879192",
-        "openfootball": "ad9908c355509d32810a",
-        "thesportsdb": "2494173"
+        "openfootball": "ad9908c355509d32810a"
       },
-      "retrieved_at": "2026-12-28T01:08:32.375609+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.324327+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -5522,11 +5394,11 @@
           "label": "1 · Everton gewinnt",
           "probability": 0.2148,
           "fair_odds": 4.66,
-          "bookmaker_odds": 4.8,
+          "bookmaker_odds": 5.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
-          "value_edge": 0.0309,
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
+          "value_edge": 0.0738,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -5541,11 +5413,11 @@
           "label": "X · Unentschieden",
           "probability": 0.2582,
           "fair_odds": 3.87,
-          "bookmaker_odds": 4.2,
+          "bookmaker_odds": 4.3,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
-          "value_edge": 0.0844,
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
+          "value_edge": 0.1102,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -5560,11 +5432,11 @@
           "label": "2 · Manchester City gewinnt",
           "probability": 0.527,
           "fair_odds": 1.9,
-          "bookmaker_odds": 1.67,
+          "bookmaker_odds": 1.65,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
-          "value_edge": -0.1216,
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
+          "value_edge": -0.1329,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -5579,11 +5451,11 @@
           "label": "Over 2,5 Tore",
           "probability": 0.5098,
           "fair_odds": 1.96,
-          "bookmaker_odds": 1.61,
+          "bookmaker_odds": 1.65,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
-          "value_edge": -0.1812,
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
+          "value_edge": -0.1613,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -5598,11 +5470,11 @@
           "label": "Under 2,5 Tore",
           "probability": 0.4902,
           "fair_odds": 2.04,
-          "bookmaker_odds": 2.3,
+          "bookmaker_odds": 2.25,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.679091+00:00",
-          "value_edge": 0.1275,
+          "odds_retrieved_at": "2026-12-28T11:35:35.324327+00:00",
+          "value_edge": 0.103,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -5746,7 +5618,7 @@
         "espn": "401879670",
         "openfootball": "242081cc2949f4e4ebc9"
       },
-      "retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.384835+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -5851,11 +5723,11 @@
           "label": "1 · Southampton gewinnt",
           "probability": 0.5718,
           "fair_odds": 1.75,
-          "bookmaker_odds": 2.65,
+          "bookmaker_odds": 2.6,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
-          "value_edge": 0.5152,
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
+          "value_edge": 0.4866,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -5870,11 +5742,11 @@
           "label": "X · Unentschieden",
           "probability": 0.2364,
           "fair_odds": 4.23,
-          "bookmaker_odds": 3.8,
+          "bookmaker_odds": 3.9,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
-          "value_edge": -0.1018,
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
+          "value_edge": -0.0781,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "locked_validation",
@@ -5892,7 +5764,7 @@
           "bookmaker_odds": 2.45,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:30.749692+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.384835+00:00",
           "value_edge": -0.5299,
           "confidence": 0.729,
           "readiness": "training",
@@ -6073,7 +5945,7 @@
       "source_ids": {
         "espn": "401885350"
       },
-      "retrieved_at": "2026-12-28T01:08:31.449487+00:00",
+      "retrieved_at": "2026-12-28T11:35:35.890561+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -6198,11 +6070,11 @@
           "label": "1 · Benfica gewinnt",
           "probability": 0.3788,
           "fair_odds": 2.64,
-          "bookmaker_odds": 1.65,
+          "bookmaker_odds": 1.69,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:31.449487+00:00",
-          "value_edge": -0.3768,
+          "odds_retrieved_at": "2026-12-28T11:35:35.890561+00:00",
+          "value_edge": -0.3599,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -6217,11 +6089,11 @@
           "label": "X · Unentschieden",
           "probability": 0.2534,
           "fair_odds": 3.95,
-          "bookmaker_odds": 4.3,
+          "bookmaker_odds": 4.1,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:31.449487+00:00",
-          "value_edge": 0.0896,
+          "odds_retrieved_at": "2026-12-28T11:35:35.890561+00:00",
+          "value_edge": 0.0389,
           "confidence": 0.679,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -6239,7 +6111,7 @@
           "bookmaker_odds": 4.4,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:08:31.449487+00:00",
+          "odds_retrieved_at": "2026-12-28T11:35:35.890561+00:00",
           "value_edge": 0.6182,
           "confidence": 0.679,
           "readiness": "training",
@@ -6422,7 +6294,7 @@
         "espn": "401878730",
         "openfootball": "799cd0e36c2967989913"
       },
-      "retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+      "retrieved_at": "2026-12-28T11:36:34.768811+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -6470,7 +6342,7 @@
           "bookmaker_odds": 3.95,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": 0.4391,
           "confidence": 0.729,
           "readiness": "training",
@@ -6489,7 +6361,7 @@
           "bookmaker_odds": 4.1,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": 0.1903,
           "confidence": 0.729,
           "readiness": "training",
@@ -6508,7 +6380,7 @@
           "bookmaker_odds": 1.83,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": -0.3669,
           "confidence": 0.729,
           "readiness": "training",
@@ -6527,7 +6399,7 @@
           "bookmaker_odds": 1.61,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": -0.2663,
           "confidence": 0.729,
           "readiness": "training",
@@ -6546,7 +6418,7 @@
           "bookmaker_odds": 2.35,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": 0.2764,
           "confidence": 0.729,
           "readiness": "training",
@@ -6691,7 +6563,7 @@
         "espn": "401879193",
         "openfootball": "3f55b3efbfd995970f3b"
       },
-      "retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+      "retrieved_at": "2026-12-28T11:36:34.768811+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -6796,11 +6668,11 @@
           "label": "1 · Crystal Palace gewinnt",
           "probability": 0.3408,
           "fair_odds": 2.93,
-          "bookmaker_odds": 3.6,
+          "bookmaker_odds": 3.35,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
-          "value_edge": 0.227,
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
+          "value_edge": 0.1418,
           "confidence": 0.75,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -6818,7 +6690,7 @@
           "bookmaker_odds": 3.75,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": -0.0094,
           "confidence": 0.75,
           "readiness": "training",
@@ -6834,11 +6706,11 @@
           "label": "2 · AFC Bournemouth gewinnt",
           "probability": 0.395,
           "fair_odds": 2.53,
-          "bookmaker_odds": 2.0,
+          "bookmaker_odds": 2.1,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
-          "value_edge": -0.2099,
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
+          "value_edge": -0.1704,
           "confidence": 0.75,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -6853,11 +6725,11 @@
           "label": "Over 2,5 Tore",
           "probability": 0.5607,
           "fair_odds": 1.78,
-          "bookmaker_odds": 1.67,
+          "bookmaker_odds": 1.65,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
-          "value_edge": -0.0654,
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
+          "value_edge": -0.0775,
           "confidence": 0.75,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -6872,11 +6744,11 @@
           "label": "Under 2,5 Tore",
           "probability": 0.4393,
           "fair_odds": 2.28,
-          "bookmaker_odds": 2.2,
+          "bookmaker_odds": 2.25,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
-          "value_edge": -0.0336,
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
+          "value_edge": -0.0117,
           "confidence": 0.75,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -7020,7 +6892,7 @@
         "espn": "401879191",
         "openfootball": "a96e9ffc385765dd3d53"
       },
-      "retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+      "retrieved_at": "2026-12-28T11:36:34.768811+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -7148,7 +7020,7 @@
           "bookmaker_odds": 6.5,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": 0.356,
           "confidence": 0.75,
           "readiness": "training",
@@ -7167,7 +7039,7 @@
           "bookmaker_odds": 4.5,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": 0.1799,
           "confidence": 0.75,
           "readiness": "training",
@@ -7186,7 +7058,7 @@
           "bookmaker_odds": 1.49,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": -0.2127,
           "confidence": 0.75,
           "readiness": "training",
@@ -7205,7 +7077,7 @@
           "bookmaker_odds": 1.74,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": -0.1499,
           "confidence": 0.75,
           "readiness": "training",
@@ -7224,7 +7096,7 @@
           "bookmaker_odds": 2.1,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": 0.0745,
           "confidence": 0.75,
           "readiness": "training",
@@ -7369,7 +7241,7 @@
         "espn": "401879188",
         "openfootball": "f4586a2fe677ed1d8022"
       },
-      "retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+      "retrieved_at": "2026-12-28T11:36:34.768811+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -7417,7 +7289,7 @@
           "bookmaker_odds": 1.59,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": -0.152,
           "confidence": 0.729,
           "readiness": "training",
@@ -7436,7 +7308,7 @@
           "bookmaker_odds": 4.4,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": 0.0864,
           "confidence": 0.729,
           "readiness": "training",
@@ -7455,7 +7327,7 @@
           "bookmaker_odds": 5.25,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": 0.1505,
           "confidence": 0.729,
           "readiness": "training",
@@ -7474,7 +7346,7 @@
           "bookmaker_odds": 1.65,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": -0.0818,
           "confidence": 0.729,
           "readiness": "training",
@@ -7493,7 +7365,7 @@
           "bookmaker_odds": 2.25,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": -0.0058,
           "confidence": 0.729,
           "readiness": "training",
@@ -7638,7 +7510,7 @@
         "espn": "401879187",
         "openfootball": "ab21c065c3a3ad24392f"
       },
-      "retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+      "retrieved_at": "2026-12-28T11:36:34.768811+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -7746,7 +7618,7 @@
           "bookmaker_odds": 2.1,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": 0.0098,
           "confidence": 0.729,
           "readiness": "training",
@@ -7765,7 +7637,7 @@
           "bookmaker_odds": 3.6,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": -0.1745,
           "confidence": 0.729,
           "readiness": "training",
@@ -7784,7 +7656,7 @@
           "bookmaker_odds": 3.45,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": -0.0001,
           "confidence": 0.729,
           "readiness": "training",
@@ -7800,11 +7672,11 @@
           "label": "Over 2,5 Tore",
           "probability": 0.6891,
           "fair_odds": 1.45,
-          "bookmaker_odds": 1.8,
+          "bookmaker_odds": 1.83,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
-          "value_edge": 0.2403,
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
+          "value_edge": 0.2633,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -7819,11 +7691,11 @@
           "label": "Under 2,5 Tore",
           "probability": 0.3109,
           "fair_odds": 3.22,
-          "bookmaker_odds": 2.0,
+          "bookmaker_odds": 1.95,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
-          "value_edge": -0.3781,
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
+          "value_edge": -0.3929,
           "confidence": 0.729,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -7967,7 +7839,7 @@
         "espn": "401879194",
         "openfootball": "53803fb8dd5bddd5aed2"
       },
-      "retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+      "retrieved_at": "2026-12-28T11:36:34.768811+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -8092,11 +7964,11 @@
           "label": "1 · Aston Villa gewinnt",
           "probability": 0.4037,
           "fair_odds": 2.48,
-          "bookmaker_odds": 2.65,
+          "bookmaker_odds": 2.55,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
-          "value_edge": 0.0699,
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
+          "value_edge": 0.0295,
           "confidence": 0.75,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -8111,11 +7983,11 @@
           "label": "X · Unentschieden",
           "probability": 0.2438,
           "fair_odds": 4.1,
-          "bookmaker_odds": 3.95,
+          "bookmaker_odds": 3.9,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
-          "value_edge": -0.0368,
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
+          "value_edge": -0.049,
           "confidence": 0.75,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -8130,11 +8002,11 @@
           "label": "2 · Liverpool gewinnt",
           "probability": 0.3524,
           "fair_odds": 2.84,
-          "bookmaker_odds": 2.45,
+          "bookmaker_odds": 2.5,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
-          "value_edge": -0.1366,
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
+          "value_edge": -0.1189,
           "confidence": 0.75,
           "readiness": "training",
           "probability_status": "probability_ready",
@@ -8316,7 +8188,7 @@
         "espn": "401879189",
         "openfootball": "7ab71cab35cfc8825f2c"
       },
-      "retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+      "retrieved_at": "2026-12-28T11:36:34.768811+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -8364,7 +8236,7 @@
           "bookmaker_odds": 5.0,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": -0.0115,
           "confidence": 0.729,
           "readiness": "training",
@@ -8383,7 +8255,7 @@
           "bookmaker_odds": 4.5,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": -0.0009,
           "confidence": 0.729,
           "readiness": "training",
@@ -8402,7 +8274,7 @@
           "bookmaker_odds": 1.59,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.005505+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:34.768811+00:00",
           "value_edge": -0.0784,
           "confidence": 0.729,
           "readiness": "training",
@@ -8583,7 +8455,7 @@
       "source_ids": {
         "espn": "401885356"
       },
-      "retrieved_at": "2026-12-28T01:09:29.800052+00:00",
+      "retrieved_at": "2026-12-28T11:36:35.414884+00:00",
       "stale": false,
       "team_mapping": {
         "home": {
@@ -8631,7 +8503,7 @@
           "bookmaker_odds": 2.55,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.800052+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:35.414884+00:00",
           "value_edge": 0.2457,
           "confidence": 0.7,
           "readiness": "training",
@@ -8650,7 +8522,7 @@
           "bookmaker_odds": 3.35,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.800052+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:35.414884+00:00",
           "value_edge": -0.1246,
           "confidence": 0.7,
           "readiness": "training",
@@ -8666,11 +8538,11 @@
           "label": "2 · Alverca gewinnt",
           "probability": 0.2502,
           "fair_odds": 4.0,
-          "bookmaker_odds": 2.6,
+          "bookmaker_odds": 2.65,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.800052+00:00",
-          "value_edge": -0.3495,
+          "odds_retrieved_at": "2026-12-28T11:36:35.414884+00:00",
+          "value_edge": -0.337,
           "confidence": 0.7,
           "readiness": "training",
           "probability_status": "locked_validation",
@@ -8688,7 +8560,7 @@
           "bookmaker_odds": 1.8,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.800052+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:35.414884+00:00",
           "value_edge": -0.0459,
           "confidence": 0.7,
           "readiness": "training",
@@ -8707,7 +8579,7 @@
           "bookmaker_odds": 1.91,
           "bookmaker": "DraftKings",
           "odds_source": "espn_odds",
-          "odds_retrieved_at": "2026-12-28T01:09:29.800052+00:00",
+          "odds_retrieved_at": "2026-12-28T11:36:35.414884+00:00",
           "value_edge": -0.1028,
           "confidence": 0.7,
           "readiness": "training",
@@ -8969,118 +8841,83 @@
     "partial_failures": [
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-28",
-        "league": "4332"
-      },
-      {
-        "source": "TheSportsDB",
-        "query_date": "2026-12-28",
-        "league": "4394"
-      },
-      {
-        "source": "TheSportsDB",
-        "query_date": "2026-12-28",
-        "league": "4334"
-      },
-      {
-        "source": "TheSportsDB",
-        "query_date": "2026-12-28",
+        "query_date": "2026-12-27",
         "league": "4337"
       },
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-28",
+        "query_date": "2026-12-27",
         "league": "4344"
       },
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-29",
+        "query_date": "2026-12-31",
+        "league": "4328"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2026-12-31",
         "league": "4329"
       },
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-29",
+        "query_date": "2026-12-31",
         "league": "4331"
       },
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-29",
+        "query_date": "2026-12-31",
         "league": "4399"
       },
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-29",
+        "query_date": "2026-12-31",
         "league": "4335"
       },
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-29",
+        "query_date": "2026-12-31",
         "league": "4400"
       },
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-29",
+        "query_date": "2026-12-31",
         "league": "4332"
       },
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-29",
+        "query_date": "2026-12-31",
         "league": "4394"
       },
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-29",
-        "league": "4334"
-      },
-      {
-        "source": "TheSportsDB",
-        "query_date": "2026-12-29",
+        "query_date": "2026-12-31",
         "league": "4401"
       },
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-29",
+        "query_date": "2027-01-01",
+        "league": "4394"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2027-01-01",
+        "league": "4334"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2027-01-01",
+        "league": "4401"
+      },
+      {
+        "source": "TheSportsDB",
+        "query_date": "2027-01-01",
         "league": "4337"
       },
       {
         "source": "TheSportsDB",
-        "query_date": "2026-12-29",
+        "query_date": "2027-01-01",
         "league": "4344"
-      },
-      {
-        "source": "TheSportsDB",
-        "query_date": "2027-01-01",
-        "league": "4331"
-      },
-      {
-        "source": "TheSportsDB",
-        "query_date": "2027-01-01",
-        "league": "4399"
-      },
-      {
-        "source": "TheSportsDB",
-        "query_date": "2027-01-01",
-        "league": "4400"
-      },
-      {
-        "source": "TheSportsDB",
-        "query_date": "2027-01-01",
-        "league": "4332"
-      },
-      {
-        "source": "TheSportsDB",
-        "query_date": "2027-01-01",
-        "league": "4394"
-      },
-      {
-        "source": "TheSportsDB",
-        "query_date": "2027-01-01",
-        "league": "4334"
-      },
-      {
-        "source": "TheSportsDB",
-        "query_date": "2027-01-01",
-        "league": "4401"
       }
     ],
     "kickoff_conflicts": [
@@ -9104,9 +8941,10 @@
     "espn_odds": 131,
     "openligadb_fixtures": 0,
     "openfootball_fixtures": 26,
-    "thesportsdb_fixtures": 7,
-    "thesportsdb_confirmed_fixtures": 3,
+    "thesportsdb_fixtures": 4,
+    "thesportsdb_confirmed_fixtures": 0,
     "thesportsdb_failed_leagues": [
+      "4328",
       "4329",
       "4331",
       "4332",
@@ -9121,8 +8959,9 @@
     ],
     "merged_fixtures": 27,
     "errors": [
-      "TheSportsDB 2026-12-30: TheSportsDB failed for all 12 requested leagues",
-      "TheSportsDB 2026-12-31: TheSportsDB failed for all 12 requested leagues"
+      "TheSportsDB 2026-12-28: TheSportsDB failed for all 12 requested leagues",
+      "TheSportsDB 2026-12-29: TheSportsDB failed for all 12 requested leagues",
+      "TheSportsDB 2026-12-30: TheSportsDB failed for all 12 requested leagues"
     ]
   },
   "training": {
@@ -9150,7 +8989,7 @@
   },
   "live_evaluation": {
     "schema_version": 1,
-    "generated_at": "2026-12-28T01:08:27.287628+00:00",
+    "generated_at": "2026-12-28T11:35:33.393673+00:00",
     "total_predictions": 20413,
     "settled_predictions": 19940,
     "pending_predictions": 473,
